@@ -1,0 +1,195 @@
+<!doctype html>
+<html data-skin="ai" lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>반복 업무 자동화하기 | AI 활용 따라하기</title>
+<meta name="description" content="Claude 공식 채널과 국내외 AI 전문가들의 유튜브 영상을 매일 모니터링해 기능별 따라 하기 가이드로 정리합니다.">
+<meta property="og:title" content="반복 업무 자동화하기 | AI 활용 따라하기">
+<meta property="og:description" content="Claude 공식 채널과 국내외 AI 전문가들의 유튜브 영상을 매일 모니터링해 기능별 따라 하기 가이드로 정리합니다.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../../assets/style.css">
+<meta name="color-scheme" content="dark"><meta name="theme-color" content="#07080d"><style>html{background:#07080d}</style><link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700;900&display=swap"><link rel="stylesheet" href="https://changhoonchoi-droid.github.io/assets/tm-skin.css"></head>
+<body class="ai">
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="../index.html"><span class="dot"></span>AI 활용 따라하기</a>
+    <nav><a href="https://changhoonchoi-droid.github.io/">🏠 홈</a><a href="../index.html#flows">목표별 지도</a><a href="../index.html">가이드</a><a href="../videos.html">전체 영상</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<section class="hero">
+  <div class="date"><a href="../index.html">목표별 지도</a> › 반복 업무 자동화하기</div>
+  <h1>반복 업무 자동화하기</h1>
+  <p>매주 같은 형식으로 하는 보고·메일 정리 업무를 스킬과 예약 작업으로 맡깁니다.</p>
+  <div class="wf-facts"><span><b>결과물</b> 정해진 시각에 메일·일정 브리핑이나 보고서 초안을 자동으로 받는 흐름이 생깁니다.</span><span><b>난이도</b> 중급</span>
+    <span><b>시간</b> 처음 3~4시간</span><span><b>단계</b> 7개</span></div>
+  <div class="cos"><span class="co">Cowork</span><span class="co">커넥터</span><span class="co">스킬</span><span class="co">예약 작업</span><span class="co">n8n</span></div>
+</section>
+<div class="prog"><div class="prog-track"><div id="prog-bar"></div></div><span id="prog-txt" class="muted small"></span>
+  <button type="button" id="reset" class="linkish small">처음부터</button></div>
+<p class="muted small hint">카드를 누르면 단계별 세부 방법이 열립니다. 점선 카드는 영상 밖에서 덧붙인 보충 단계입니다. · 2026-12-01 갱신</p>
+<div class="flow" style="--cols:4"><div class="phase"><div class="phase-h"><span>1</span>준비</div>
+  <div class="nodes"><button class="node" type="button" data-id="s1" aria-haspopup="dialog">
+  <span class="num">1</span>
+  <span class="nbody"><span class="nt">코워크로 폴더 정리 맡기기</span><span class="ns">범위가 분명한 작업으로 코워크 익히기</span>
+  <span class="ntool">Cowork</span></span><span class="check" aria-hidden="true">✓</span></button><button class="node" type="button" data-id="s2" aria-haspopup="dialog">
+  <span class="num">2</span>
+  <span class="nbody"><span class="nt">커넥터로 업무 도구 연결</span><span class="ns">Gmail·캘린더·드라이브를 Claude에 연결</span>
+  <span class="ntool">Claude 앱</span></span><span class="check" aria-hidden="true">✓</span></button></div></div><div class="phase"><div class="phase-h"><span>2</span>양식 저장</div>
+  <div class="nodes"><button class="node" type="button" data-id="s3" aria-haspopup="dialog">
+  <span class="num">3</span>
+  <span class="nbody"><span class="nt">보고서 형식을 스킬로 저장</span><span class="ns">잘 쓴 보고서를 스킬로 고정</span>
+  <span class="ntool">스킬</span></span><span class="check" aria-hidden="true">✓</span></button></div></div><div class="phase"><div class="phase-h"><span>3</span>자동화</div>
+  <div class="nodes"><button class="node" type="button" data-id="s4" aria-haspopup="dialog">
+  <span class="num">4</span>
+  <span class="nbody"><span class="nt">메일 브리핑 예약하기</span><span class="ns">매일 아침 메일·일정 브리핑 받기</span>
+  <span class="ntool">Cowork 예약 작업</span></span><span class="check" aria-hidden="true">✓</span></button><button class="node" type="button" data-id="s5" aria-haspopup="dialog">
+  <span class="num">5</span>
+  <span class="nbody"><span class="nt">미팅 전후 업무 스킬화</span><span class="ns">브리핑부터 후속 메시지까지 한 번에</span>
+  <span class="ntool">Cowork</span></span><span class="check" aria-hidden="true">✓</span></button><button class="node" type="button" data-id="s6" aria-haspopup="dialog">
+  <span class="num">6</span>
+  <span class="nbody"><span class="nt">n8n으로 앱 사이 자동화</span><span class="ns">한국어 요청으로 노코드 시나리오 만들기</span>
+  <span class="ntool">n8n</span></span><span class="check" aria-hidden="true">✓</span></button></div></div><div class="phase"><div class="phase-h"><span>4</span>안전 점검</div>
+  <div class="nodes"><button class="node" type="button" data-id="s7" aria-haspopup="dialog">
+  <span class="num">7</span>
+  <span class="nbody"><span class="nt">권한과 확인 지점 정하기</span><span class="ns">맡길 범위와 사람이 확인할 곳 구분</span>
+  <span class="ntool">Claude 앱</span></span><span class="check" aria-hidden="true">✓</span></button></div></div></div>
+<dialog class="drawer" id="d-s1" aria-labelledby="t-s1">
+  <div class="dr-head"><span class="muted small">1 / 7 · 준비</span>
+    <button type="button" class="x" data-close aria-label="닫기">✕</button></div>
+  <h2 id="t-s1">코워크로 폴더 정리 맡기기</h2>
+  <div class="cos"><span class="co strong">Cowork</span></div>
+  <p>코워크는 폴더를 열어 주면 계획을 세우고 파일을 정리·작성해 줍니다. 처음에는 정리처럼 범위가 분명한 작업부터 시작합니다.</p>
+  <h3>따라 하기</h3><ol class="steps"><li>Claude 데스크톱 앱에서 <code>Cowork</code> 탭을 누릅니다.</li><li>작업할 폴더를 선택하고 접근을 허용합니다.</li><li>작업을 설명하고 변경 전에 계획을 보여 달라고 요청합니다.</li><li>제안된 계획을 확인하고 남길 파일 등은 수정 지시를 합니다.</li><li>승인하면 실제로 파일을 옮기는 진행 상황을 지켜봅니다.</li></ol>
+  <div class="example"><div class="muted small">예시 프롬프트</div><pre>다운로드 폴더의 파일을 종류별로 정리하고 싶어. 먼저 정리 계획을 보여 주고, 내가 승인하면 실행해 줘. 삭제는 하지 말고 이동만 해 줘.</pre><button class="copy" type="button">복사</button></div>
+  <ul class="tips"><li>처음엔 중요하지 않은 폴더로 연습합니다.</li><li>작업 중에는 데스크톱 앱을 열어 두어야 합니다.</li></ul>
+  <h3>자세한 기능 가이드</h3><div class="refs"><a class="refl" href="../guide/automation.html#g1">업무 자동화·에이전트 › Cowork로 폴더 정리 맡기기</a><a class="refl" href="../guide/start.html#g9">Claude 시작하기 › 코워크로 폴더 업무 맡기기</a></div>
+  <h3>참고 영상</h3><div class="vchips one"><a class="vchip" href="https://www.youtube.com/watch?v=xzLs8oiy8F0" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/xzLs8oiy8F0/mqdefault.jpg" alt="" loading="lazy"><span><b>클로드 코워크 7월 업데이트와 실습 3가지</b><span class="muted">이동훈의 루트AI · 2026-08-01</span></span></a><a class="vchip" href="https://www.youtube.com/watch?v=fjMceSbXTRM" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/fjMceSbXTRM/mqdefault.jpg" alt="" loading="lazy"><span><b>클로드 채팅·코워크·코드·디자인 한 번에 정리</b><span class="muted">이동훈의 루트AI · 2026-08-27</span></span></a><a class="vchip" href="https://www.youtube.com/watch?v=Lbml7IuGJYw" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/Lbml7IuGJYw/mqdefault.jpg" alt="" loading="lazy"><span><b>Claude Cowork 시작하기</b><span class="muted">Claude (공식) · 2026-05-08</span></span></a></div>
+  <label class="donel"><input type="checkbox" class="donebox" data-id="s1"> 이 단계 완료</label>
+  <div class="dr-nav"><span></span><button type="button" class="nav-b next" data-go="s2">커넥터로 업무 도구 연결 →</button></div>
+</dialog><dialog class="drawer" id="d-s2" aria-labelledby="t-s2">
+  <div class="dr-head"><span class="muted small">2 / 7 · 준비</span>
+    <button type="button" class="x" data-close aria-label="닫기">✕</button></div>
+  <h2 id="t-s2">커넥터로 업무 도구 연결</h2>
+  <div class="cos"><span class="co strong">Claude 앱</span></div>
+  <p>커넥터를 연결하면 Claude가 내 메일·일정·문서를 직접 읽고 쓸 수 있습니다. 자동화의 재료가 되는 첫 단계입니다.</p>
+  <h3>따라 하기</h3><ol class="steps"><li>대화창 아래 <code>+</code>를 누르고 <code>커넥터</code>를 선택합니다.</li><li><code>커넥터 추가</code> → <code>커넥터 둘러보기</code>를 선택합니다.</li><li>Gmail, 구글 캘린더, 노션, 구글 드라이브 등을 검색합니다.</li><li>서비스 옆 <code>+</code>를 누르고 계정으로 로그인해 인증합니다.</li><li>채팅에서 드라이브 파일을 찾아 메일 초안을 써 달라고 요청해 연결을 확인합니다.</li></ol>
+  <div class="example"><div class="muted small">예시 프롬프트</div><pre>구글 드라이브에서 이번 달 견적서 파일을 찾아서, 거래처에 보낼 안내 메일 초안을 써 줘.</pre><button class="copy" type="button">복사</button></div>
+  <ul class="tips"><li>연결된 계정이 어느 것인지 미리 확인해 두세요.</li></ul>
+  <h3>자세한 기능 가이드</h3><div class="refs"><a class="refl" href="../guide/connect.html#g1">MCP·커넥터 연결 › 커넥터로 구글 드라이브·노션 연결하기</a></div>
+  <h3>참고 영상</h3><div class="vchips one"><a class="vchip" href="https://www.youtube.com/watch?v=xzLs8oiy8F0" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/xzLs8oiy8F0/mqdefault.jpg" alt="" loading="lazy"><span><b>클로드 코워크 7월 업데이트와 실습 3가지</b><span class="muted">이동훈의 루트AI · 2026-08-01</span></span></a><a class="vchip" href="https://www.youtube.com/watch?v=vbqR91k-mVg" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/vbqR91k-mVg/mqdefault.jpg" alt="" loading="lazy"><span><b>클로드 사용법 A to Z: 가입부터 업무 활용까지</b><span class="muted">온선 [온라인 선생님]  · 2026-07-27</span></span></a></div>
+  <label class="donel"><input type="checkbox" class="donebox" data-id="s2"> 이 단계 완료</label>
+  <div class="dr-nav"><button type="button" class="nav-b" data-go="s1">← 코워크로 폴더 정리 맡기기</button><button type="button" class="nav-b next" data-go="s3">보고서 형식을 스킬로 저장 →</button></div>
+</dialog><dialog class="drawer" id="d-s3" aria-labelledby="t-s3">
+  <div class="dr-head"><span class="muted small">3 / 7 · 양식 저장</span>
+    <button type="button" class="x" data-close aria-label="닫기">✕</button></div>
+  <h2 id="t-s3">보고서 형식을 스킬로 저장</h2>
+  <div class="cos"><span class="co strong">스킬</span></div>
+  <p>스킬은 반복 업무의 양식과 작업 방식을 저장해 두는 기능입니다. 한 번 가르쳐 두면 이번 주 자료만 주고 같은 형식의 초안을 받습니다.</p>
+  <h3>따라 하기</h3><ol class="steps"><li>평소 쓰는 보고서 양식 파일을 채팅에 첨부합니다.</li><li>이 형식을 분석해 보고서 만드는 스킬을 만들어 달라고 요청합니다.</li><li>결과에서 <code>스킬 저장</code>을 눌러 내 스킬로 저장합니다.</li><li>사용할 때는 <code>/</code>와 스킬 이름을 입력하고 주제를 적어 요청합니다.</li><li>저장된 스킬은 <code>+</code> 메뉴의 <code>스킬</code>에서 확인합니다.</li></ol>
+  <div class="example"><div class="muted small">예시 프롬프트</div><pre>이 보고서 형식을 분석해서 회사 보고서 만드는 스킬 제작해 줘. 답변은 한국어로 해 줘</pre><button class="copy" type="button">복사</button></div>
+  <ul class="tips"><li>스킬은 일반 텍스트 파일이라 언제든 열어서 동작을 확인할 수 있습니다.</li><li>중요한 문서는 직접 읽고 고치세요.</li></ul>
+  <h3>자세한 기능 가이드</h3><div class="refs"><a class="refl" href="../guide/automation.html#g5">업무 자동화·에이전트 › 보고서 형식을 스킬로 고정하기</a></div>
+  <h3>참고 영상</h3><div class="vchips one"><a class="vchip" href="https://www.youtube.com/watch?v=pUQR4DOXeGg" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/pUQR4DOXeGg/mqdefault.jpg" alt="" loading="lazy"><span><b>AI로 메일·회의록·PDF 업무 시간 줄이기</b><span class="muted">커리어해커 알렉스 · 2026-11-08</span></span></a><a class="vchip" href="https://www.youtube.com/watch?v=lsufr1i6ACY" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/lsufr1i6ACY/mqdefault.jpg" alt="" loading="lazy"><span><b>마케팅 운영 주간 리포트를 Cowork로 자동화</b><span class="muted">Claude (공식) · 2026-05-18</span></span></a><a class="vchip" href="https://www.youtube.com/watch?v=dDg7vhvtbEE" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/dDg7vhvtbEE/mqdefault.jpg" alt="" loading="lazy"><span><b>Cowork로 영업 미팅 준비와 후속 처리</b><span class="muted">Claude (공식) · 2026-05-18</span></span></a><a class="vchip" href="https://www.youtube.com/watch?v=vbqR91k-mVg" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/vbqR91k-mVg/mqdefault.jpg" alt="" loading="lazy"><span><b>클로드 사용법 A to Z: 가입부터 업무 활용까지</b><span class="muted">온선 [온라인 선생님]  · 2026-07-27</span></span></a></div>
+  <label class="donel"><input type="checkbox" class="donebox" data-id="s3"> 이 단계 완료</label>
+  <div class="dr-nav"><button type="button" class="nav-b" data-go="s2">← 커넥터로 업무 도구 연결</button><button type="button" class="nav-b next" data-go="s4">메일 브리핑 예약하기 →</button></div>
+</dialog><dialog class="drawer" id="d-s4" aria-labelledby="t-s4">
+  <div class="dr-head"><span class="muted small">4 / 7 · 자동화</span>
+    <button type="button" class="x" data-close aria-label="닫기">✕</button></div>
+  <h2 id="t-s4">메일 브리핑 예약하기</h2>
+  <div class="cos"><span class="co strong">Cowork 예약 작업</span></div>
+  <p>Gmail 등을 연결해 두면 매일 정해진 시각에 메일과 일정을 요약한 브리핑을 받을 수 있습니다. 발송까지 시킬 때는 초안으로만 남기게 하면 안전합니다.</p>
+  <h3>따라 하기</h3><ol class="steps"><li>Gmail 또는 Microsoft 365 커넥터가 <code>+</code> → <code>커넥터</code>에서 켜져 있는지 확인합니다.</li><li>어제 오후 6시 이후 메일과 캘린더 일정으로 브리핑을 만들어 달라고 요청합니다.</li><li>같은 내용을 아침 7시 50분마다 실행하는 예약 작업으로 등록해 달라고 요청합니다.</li><li>Claude가 만든 프롬프트 초안과 주기를 확인하고 수락합니다.</li><li>좌측 <code>예약됨</code>에서 스케줄과 지난 실행 기록을 확인합니다.</li></ol>
+  <div class="example"><div class="muted small">예시 프롬프트</div><pre>어제 오후 6시 이후 받은 메일과 오늘 캘린더 일정을 보고 우선순위 브리핑을 만들어 줘. 그리고 이걸 매일 아침 7시 50분에 실행하는 예약 작업으로 등록해 줘.</pre><button class="copy" type="button">복사</button></div>
+  <ul class="tips"><li>예약 작업은 유료 플랜에서만 쓸 수 있습니다.</li><li>실행마다 새 세션으로 돌아가 최신 파일 상태를 기준으로 합니다.</li></ul>
+  <h3>자세한 기능 가이드</h3><div class="refs"><a class="refl" href="../guide/automation.html#g3">업무 자동화·에이전트 › 메일 브리핑을 예약 작업으로 받기</a><a class="refl" href="../guide/automation.html#g4">업무 자동화·에이전트 › Cowork 예약 작업 직접 만들기</a></div>
+  <h3>참고 영상</h3><div class="vchips one"><a class="vchip" href="https://www.youtube.com/watch?v=NXpLy2b88Cg" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/NXpLy2b88Cg/mqdefault.jpg" alt="" loading="lazy"><span><b>직장인이 알아야 할 클로드 핵심 기능 16가지</b><span class="muted">이동훈의 루트AI · 2026-11-15</span></span></a><a class="vchip" href="https://www.youtube.com/watch?v=xzLs8oiy8F0" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/xzLs8oiy8F0/mqdefault.jpg" alt="" loading="lazy"><span><b>클로드 코워크 7월 업데이트와 실습 3가지</b><span class="muted">이동훈의 루트AI · 2026-08-01</span></span></a><a class="vchip" href="https://www.youtube.com/watch?v=tYOI-WoLS_o" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/tYOI-WoLS_o/mqdefault.jpg" alt="" loading="lazy"><span><b>Cowork로 업무 위임하고 예약 작업 만들기</b><span class="muted">Claude (공식) · 2026-06-21</span></span></a></div>
+  <label class="donel"><input type="checkbox" class="donebox" data-id="s4"> 이 단계 완료</label>
+  <div class="dr-nav"><button type="button" class="nav-b" data-go="s3">← 보고서 형식을 스킬로 저장</button><button type="button" class="nav-b next" data-go="s5">미팅 전후 업무 스킬화 →</button></div>
+</dialog><dialog class="drawer" id="d-s5" aria-labelledby="t-s5">
+  <div class="dr-head"><span class="muted small">5 / 7 · 자동화</span>
+    <button type="button" class="x" data-close aria-label="닫기">✕</button></div>
+  <h2 id="t-s5">미팅 전후 업무 스킬화</h2>
+  <div class="cos"><span class="co strong">Cowork</span></div>
+  <p>여러 곳에 흩어진 정보를 스킬 하나로 모아 미팅 브리핑을 만들고, 미팅 뒤에는 녹취록으로 할 일과 후속 메시지를 만듭니다.</p>
+  <h3>따라 하기</h3><ol class="steps"><li>미팅 전에 알고 싶은 내용을 설명해 스킬 파일 초안을 만듭니다.</li><li>설정에서 필요한 커넥터(Slack, 이메일, 캘린더 등)를 연결합니다.</li><li>읽고 저장할 폴더를 지정합니다.</li><li>테스트용 건으로 스킬을 실행해 결과를 보고 다듬습니다.</li><li>미팅 전 <code>/</code>로 스킬을 고르고 고객사 이름을 입력합니다.</li><li>미팅 후 녹취록 처리 스킬로 할 일과 후속 메시지를 만들고 확인한 뒤 발송합니다.</li></ol>
+  <div class="example"><div class="muted small">예시 프롬프트</div><pre>Prep me for today&#x27;s call with Acme Corp at 1PM.</pre><button class="copy" type="button">복사</button></div>
+  <ul class="tips"><li>처음에는 테스트 건으로 돌려 보고 실제에 쓰세요.</li><li>이름을 걸고 보내는 답장은 브리핑의 근거를 원문에서 직접 확인합니다.</li></ul>
+  <h3>자세한 기능 가이드</h3><div class="refs"><a class="refl" href="../guide/automation.html#g6">업무 자동화·에이전트 › 미팅 전후 업무를 스킬로 자동화하기</a></div>
+  <h3>참고 영상</h3><div class="vchips one"><a class="vchip" href="https://www.youtube.com/watch?v=tYOI-WoLS_o" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/tYOI-WoLS_o/mqdefault.jpg" alt="" loading="lazy"><span><b>Cowork로 업무 위임하고 예약 작업 만들기</b><span class="muted">Claude (공식) · 2026-06-21</span></span></a><a class="vchip" href="https://www.youtube.com/watch?v=dDg7vhvtbEE" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/dDg7vhvtbEE/mqdefault.jpg" alt="" loading="lazy"><span><b>Cowork로 영업 미팅 준비와 후속 처리</b><span class="muted">Claude (공식) · 2026-05-18</span></span></a><a class="vchip" href="https://www.youtube.com/watch?v=EPUg9pmfPk0" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/EPUg9pmfPk0/mqdefault.jpg" alt="" loading="lazy"><span><b>법무팀을 위한 Claude Cowork 활용법</b><span class="muted">Claude (공식) · 2026-05-18</span></span></a></div>
+  <label class="donel"><input type="checkbox" class="donebox" data-id="s5"> 이 단계 완료</label>
+  <div class="dr-nav"><button type="button" class="nav-b" data-go="s4">← 메일 브리핑 예약하기</button><button type="button" class="nav-b next" data-go="s6">n8n으로 앱 사이 자동화 →</button></div>
+</dialog><dialog class="drawer" id="d-s6" aria-labelledby="t-s6">
+  <div class="dr-head"><span class="muted small">6 / 7 · 자동화</span>
+    <button type="button" class="x" data-close aria-label="닫기">✕</button></div>
+  <h2 id="t-s6">n8n으로 앱 사이 자동화</h2>
+  <div class="cos"><span class="co strong">n8n</span></div>
+  <p>슬랙·노션·구글 시트처럼 여러 서비스를 잇는 자동화는 n8n 같은 노코드 도구가 알맞습니다. 한국어로 요청하면 AI 빌더가 노드를 만들어 줍니다.</p>
+  <h3>따라 하기</h3><ol class="steps"><li>n8n 클라우드에 가입하고 새 워크플로우를 만듭니다.</li><li><code>빌드 위드 AI</code>를 클릭하고 <code>빌드</code>를 선택합니다.</li><li>자동화할 내용을 트리거 시점과 처리 방식까지 구체적으로 적습니다.</li><li>만들어진 각 노드를 클릭해 설정을 확인합니다.</li><li>API 키와 OAuth 인증 정보는 직접 연결합니다.</li><li>테스트 데이터로 실행해 동작을 확인한 뒤 사용합니다.</li></ol>
+  <div class="example"><div class="muted small">예시 프롬프트</div><pre>슬랙 채널에 긴급이 들어간 메시지가 오면 노션에 저장하고 담당자에게 이메일 발송해 줘</pre><button class="copy" type="button">복사</button></div>
+  <ul class="tips"><li>AI 빌더는 베타이며 프롬프트 한 번에 1크레딧을 씁니다.</li><li>기본 흐름 → 테스트 → 기능 추가 → 예외 처리 순으로 단계적으로 만드세요.</li></ul>
+  <h3>자세한 기능 가이드</h3><div class="refs"><a class="refl" href="../guide/automation.html#g11">업무 자동화·에이전트 › n8n으로 노코드 자동화 시나리오 만들기</a></div>
+  <h3>참고 영상</h3><div class="vchips one"><a class="vchip" href="https://www.youtube.com/watch?v=2y0LXsZoJAE" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/2y0LXsZoJAE/mqdefault.jpg" alt="" loading="lazy"><span><b>n8n AI 워크플로우 빌더로 자동화 만들기</b><span class="muted">이동훈의 루트AI · 2025-12-09</span></span></a><a class="vchip" href="https://www.youtube.com/watch?v=HeuI4teMkxk" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/HeuI4teMkxk/mqdefault.jpg" alt="" loading="lazy"><span><b>n8n으로 FAQ 챗봇 만들며 업무 자동화 시작하기</b><span class="muted">이동훈의 루트AI · 2026-02-04</span></span></a><a class="vchip" href="https://www.youtube.com/watch?v=uh3Y4IFGHvg" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/uh3Y4IFGHvg/mqdefault.jpg" alt="" loading="lazy"><span><b>OpenAI Agent Builder 사용법과 n8n 비교</b><span class="muted">이동훈의 루트AI · 2025-12-22</span></span></a></div>
+  <label class="donel"><input type="checkbox" class="donebox" data-id="s6"> 이 단계 완료</label>
+  <div class="dr-nav"><button type="button" class="nav-b" data-go="s5">← 미팅 전후 업무 스킬화</button><button type="button" class="nav-b next" data-go="s7">권한과 확인 지점 정하기 →</button></div>
+</dialog><dialog class="drawer" id="d-s7" aria-labelledby="t-s7">
+  <div class="dr-head"><span class="muted small">7 / 7 · 안전 점검</span>
+    <button type="button" class="x" data-close aria-label="닫기">✕</button></div>
+  <h2 id="t-s7">권한과 확인 지점 정하기</h2>
+  <div class="cos"><span class="co strong">Claude 앱</span></div>
+  <p>자동화를 늘릴수록 되돌리기 어려운 일은 사람이 확인하도록 미리 정해야 합니다. 처음에는 결과를 직접 확인하고 신뢰가 쌓이면 권한을 늘립니다.</p>
+  <h3>따라 하기</h3><ol class="steps"><li>피드백을 줄 때마다 그 내용을 스킬이나 규칙으로 남깁니다.</li><li>메일 발송처럼 되돌리기 어려운 지점은 내 확인을 받도록 정합니다.</li><li>크레딧·비용처럼 한 번에 크게 나가는 것은 상한을 정합니다.</li><li>하지 말아야 할 일을 목표·트리거·액션과 함께 적어 둡니다.</li><li>예약 결과를 몇 주간 직접 확인한 뒤 권한을 늘릴지 정합니다.</li></ol>
+  
+  <ul class="tips"><li>만드는 AI와 검사하는 AI를 분리하면 자기 결과에 관대해지는 문제를 줄입니다.</li><li>리서치에는 출처를 함께 적게 하면 거짓 정보를 줄일 수 있습니다.</li></ul>
+  <h3>자세한 기능 가이드</h3><div class="refs"><a class="refl" href="../guide/automation.html#g12">업무 자동화·에이전트 › 에이전트 개입 지점과 안전장치 설계하기</a></div>
+  <h3>참고 영상</h3><div class="vchips one"><a class="vchip" href="https://www.youtube.com/watch?v=jB2RHP2fxGY" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/jB2RHP2fxGY/mqdefault.jpg" alt="" loading="lazy"><span><b>헤르메스 에이전트 5개월 사용 후기와 활용법</b><span class="muted">신영선의 AI탐구 · 2026-11-30</span></span></a><a class="vchip" href="https://www.youtube.com/watch?v=9xAE1XQfHS0" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/9xAE1XQfHS0/mqdefault.jpg" alt="" loading="lazy"><span><b>AI 에이전트 핵심 개념 4가지 해설</b><span class="muted">커리어해커 알렉스 · 2026-11-26</span></span></a></div>
+  <label class="donel"><input type="checkbox" class="donebox" data-id="s7"> 이 단계 완료</label>
+  <div class="dr-nav"><button type="button" class="nav-b" data-go="s6">← n8n으로 앱 사이 자동화</button><span></span></div>
+</dialog>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p>각 유튜브 채널의 공개 영상과 자막을 AI(Claude)가 요약·정리했습니다. 자세한 내용과 최신 화면은 원본 영상을 확인하세요. 영상의 저작권은 각 채널에 있습니다.</p>
+    <p class="muted">매일 밤 8시 업데이트 · 모니터링 채널 9곳</p>
+  </div>
+</footer>
+<script>
+(() => {
+  const key = 'flow-done:' + location.pathname;
+  let done = new Set();
+  try { done = new Set(JSON.parse(localStorage.getItem(key) || '[]')); } catch (e) {}
+  const nodes = [...document.querySelectorAll('.node')];
+  const bar = document.getElementById('prog-bar'), txt = document.getElementById('prog-txt');
+  function paint() {
+    nodes.forEach(n => n.classList.toggle('done', done.has(n.dataset.id)));
+    document.querySelectorAll('.donebox').forEach(c => c.checked = done.has(c.dataset.id));
+    const k = nodes.filter(n => done.has(n.dataset.id)).length;
+    bar.style.width = (100 * k / nodes.length) + '%';
+    txt.textContent = k + ' / ' + nodes.length + ' 단계 완료';
+  }
+  function save() { try { localStorage.setItem(key, JSON.stringify([...done])); } catch (e) {} paint(); }
+  function open(id) {
+    document.querySelectorAll('dialog[open]').forEach(d => d.close());
+    const d = document.getElementById('d-' + id);
+    if (d) { d.showModal(); d.scrollTop = 0; history.replaceState(null, '', '#' + id); }
+  }
+  nodes.forEach(n => n.addEventListener('click', () => open(n.dataset.id)));
+  document.querySelectorAll('[data-go]').forEach(b => b.addEventListener('click', () => open(b.dataset.go)));
+  document.querySelectorAll('dialog').forEach(d => {
+    d.addEventListener('click', ev => { if (ev.target === d) d.close(); });   // backdrop click
+    d.addEventListener('close', () => history.replaceState(null, '', location.pathname));
+  });
+  document.querySelectorAll('[data-close]').forEach(b => b.addEventListener('click', () => b.closest('dialog').close()));
+  document.querySelectorAll('.donebox').forEach(c => c.addEventListener('change', () => {
+    c.checked ? done.add(c.dataset.id) : done.delete(c.dataset.id); save(); }));
+  document.getElementById('reset').addEventListener('click', () => { done.clear(); save(); });
+  document.querySelectorAll('.copy').forEach(b => b.addEventListener('click', () => {
+    navigator.clipboard.writeText(b.previousElementSibling.innerText).then(() => {
+      b.textContent = '복사됨'; setTimeout(() => b.textContent = '복사', 1500); }); }));
+  paint();
+  if (location.hash.length > 1) open(location.hash.slice(1));
+})();
+</script>
+</body>
+</html>
