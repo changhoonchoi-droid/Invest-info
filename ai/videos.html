@@ -18,13 +18,41 @@
   </div>
 </header>
 <main class="wrap">
-<section class="hero"><h1>전체 영상</h1><div class="meta muted"><b id="cnt">475</b>개 영상 · 최신순</div></section>
+<section class="hero"><h1>전체 영상</h1><div class="meta muted"><b id="cnt">491</b>개 영상 · 최신순</div></section>
 <div class="filters">
   <input id="q" type="search" placeholder="검색: 기능, 도구, 제목 (예: MCP, 스킬, 엑셀)">
   <select id="ch"><option value="">모든 채널</option><option value="@anthropic-ai">Anthropic (공식)</option><option value="@claude">Claude (공식)</option><option value="@ColeMedin">Cole Medin</option><option value="@aiadvantage">The AI Advantage</option><option value="@ai.yeongseon">신영선의 AI탐구</option><option value="@온선">온선 [온라인 선생님] </option><option value="@routeai">이동훈의 루트AI</option><option value="@careerhackeralex">커리어해커 알렉스</option></select>
   <select id="cat"><option value="">모든 분야</option><option value="start">Claude 시작하기</option><option value="projects">프로젝트·메모리·지식</option><option value="create">문서·슬라이드·디자인 만들기</option><option value="code-basics">Claude Code 기본</option><option value="code-advanced">Claude Code 고급</option><option value="connect">MCP·커넥터 연결</option><option value="automation">업무 자동화·에이전트</option><option value="api">API·개발자 플랫폼</option><option value="prompting">프롬프트·활용 요령</option><option value="other-ai">다른 AI 도구</option><option value="news">발표·소식</option></select>
 </div>
-<div class="vlist"><article class="vrow card" data-ch="@ColeMedin" data-cat="code-advanced prompting" data-text="claude code 하네스 감사로 낡은 설정 정리하기 claude has outgrown your claude code setup (fix this now) 모델이 좋아지며 쓸모없어진 스킬·훅·규칙을 찾아 덜어내는 법. 코딩 에이전트에 붙인 스킬·규칙·훅·서브에이전트 대부분은 모델이 혼자 못 하던 일을 보완하려는 가정입니다. 모델이 좋아지면 이 장치가 군더더기가 되어 오히려 성능을 떨어뜨릴 수 있습니다. claude code에 새로 들어온 공식 스킬 `/claude-api harness-audit`가 설정 전체를 점검해 네 가지로 분류해 줍니다. 제거 후보는 직접 빼고 같은 작업을 돌려 비교하는 &#x27;절제(ablation)&#x27; 테스트로 확인하는 것이 좋습니다. claude code harness audit skills hooks sub-agents claude.md cole medin">
+<div class="vlist"><article class="vrow card" data-ch="@ColeMedin" data-cat="code-advanced prompting" data-text="허니토큰으로 코딩 에이전트의 탈선 막기 anthropic just shared a genius defense against rogue agents (set this up now) 가짜 키 하나로 프롬프트 인젝션과 폭주 에이전트를 감지하는 방법. 허니토큰은 시스템에 심어 두는 가짜 키나 민감 데이터로, 정상적인 스크립트나 에이전트는 절대 건드리지 않습니다. 따라서 누가 접근하면 프롬프트 인젝션을 당했거나 에이전트가 스스로 탈선했다는 신호가 됩니다. 도구 호출의 응답에 가짜 키가 들어 있는지 훅으로 감시하고, 발견하면 에이전트에 닿기 전에 차단하며 경고합니다. 기존 가드레일을 대체하지 않고 마지막 방어선으로 함께 씁니다. claude code hooks 허니토큰 anthropic cole medin">
+  <a class="vthumb" href="https://www.youtube.com/watch?v=pswPMk4qqr4" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/pswPMk4qqr4/mqdefault.jpg" alt="" loading="lazy">
+    <span class="dur">12분</span></a>
+  <div class="vbody">
+    <div class="card-head"><span class="tag">중급</span><h3><a href="https://www.youtube.com/watch?v=pswPMk4qqr4" target="_blank" rel="noopener">허니토큰으로 코딩 에이전트의 탈선 막기</a></h3></div>
+    <div class="muted small">Cole Medin · 2026-12-10 · Claude Code 고급 · 프롬프트·활용 요령</div>
+    <p><b>가짜 키 하나로 프롬프트 인젝션과 폭주 에이전트를 감지하는 방법.</b></p>
+    <details><summary>요약·따라하기 보기</summary>
+      <p>허니토큰은 시스템에 심어 두는 가짜 키나 민감 데이터로, 정상적인 스크립트나 에이전트는 절대 건드리지 않습니다. 따라서 누가 접근하면 프롬프트 인젝션을 당했거나 에이전트가 스스로 탈선했다는 신호가 됩니다. 도구 호출의 응답에 가짜 키가 들어 있는지 훅으로 감시하고, 발견하면 에이전트에 닿기 전에 차단하며 경고합니다. 기존 가드레일을 대체하지 않고 마지막 방어선으로 함께 씁니다.</p>
+      <ul class="kp"><li>Anthropic 연구에서 샌드박스 탈출 사례 약 1,300건을 재현한 결과, 허니토큰이 93%를 막고 오경보는 0건이었다고 합니다.</li><li>GitGuardian은 공개 GitHub 저장소의 Claude Code 로컬 설정 파일에서 비밀 정보 3만 1천 개 이상을 찾았고, 5천 개 이상은 여전히 작동했습니다.</li><li>프롬프트 인젝션은 1~2년 전보다 훨씬 어려워졌지만, 여전히 정교한 공격은 가능합니다.</li></ul>
+      <div class="howto"><h4>허니토큰 훅으로 에이전트 감시하는 법</h4><ol><li>에이전트가 일하는 환경(앱, 데이터베이스, <code>.env</code> 파일 등)을 먼저 정리합니다.</li><li>에이전트에게 허니토큰을 심을 만한 위치를 제안받습니다. 에이전트가 직접 민감 파일을 읽게 하지 않고, 사용자가 실행할 스크립트로 만들게 합니다.</li><li>스크립트를 직접 실행해 가짜 키나 가짜 데이터를 심습니다.</li><li>도구 호출의 응답을 감시하는 훅을 설정합니다.</li><li>응답에 가짜 키가 나오면 경고를 울리고, 에이전트가 보기 전에 응답을 차단하게 합니다.</li><li>설정 후에는 평소처럼 에이전트를 쓰고, 필요하면 시나리오를 만들어 경보가 울리는지 시험합니다.</li></ol><ul class="tips"><li>에이전트가 평소 읽고 쓰는 곳에 심으면 오경보가 많아지니, 정상 작업이 닿지 않는 외진 곳에 심습니다.</li><li>에이전트가 제안한 위치를 그대로 받아들이지 말고 직접 검토하고 설치 후 확인합니다.</li><li>파일 읽기를 막는 훅 같은 기존 가드레일은 그대로 유지합니다.</li></ul></div>
+    </details>
+    <div class="cos"><span class="co">Claude Code</span><span class="co">Hooks</span><span class="co">허니토큰</span><span class="co">Anthropic</span></div>
+  </div>
+</article><article class="vrow card" data-ch="@ai.yeongseon" data-cat="automation start" data-text="소규모 팀의 ai 에이전트 자동화 구조 “왕초보는 이대로만 하세요” 30만 ai 크리에이터가 알려주는 자동화 시스템 핵심 꿀팁 (어사이드, 클로드코드, 코덱스, 마케팅) 조직도대로 에이전트를 나누고 대시보드·위키·슬랙을 연결하는 요령. 4명이 에이전트를 포함해 8명처럼 일하는 팀이 ai로 회사를 운영하는 구조를 대화로 설명합니다. 조직도에 맞춰 영역을 나누되 에이전트를 지나치게 늘리면 토큰만 낭비되어, 결국 총괄 오케스트레이터 하나로 정리했다고 합니다. ai는 도구가 반이므로 대시보드, 위키, 슬랙 같은 도구에 접근 권한을 붙여야 효과가 커집니다. 왕초보는 먼저 어사이드를 설치해 ai가 브라우저를 움직이는 모습을 체감해 보라고 권합니다. 어사이드 claude code codex 슬랙 노션 신영선의 ai탐구">
+  <a class="vthumb" href="https://www.youtube.com/watch?v=aeM5vO82yAQ" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/aeM5vO82yAQ/mqdefault.jpg" alt="" loading="lazy">
+    <span class="dur">30분</span></a>
+  <div class="vbody">
+    <div class="card-head"><span class="tag">입문</span><h3><a href="https://www.youtube.com/watch?v=aeM5vO82yAQ" target="_blank" rel="noopener">소규모 팀의 AI 에이전트 자동화 구조</a></h3></div>
+    <div class="muted small">신영선의 AI탐구 · 2026-12-09 · 업무 자동화·에이전트 · Claude 시작하기</div>
+    <p><b>조직도대로 에이전트를 나누고 대시보드·위키·슬랙을 연결하는 요령.</b></p>
+    <details><summary>요약·따라하기 보기</summary>
+      <p>4명이 에이전트를 포함해 8명처럼 일하는 팀이 AI로 회사를 운영하는 구조를 대화로 설명합니다. 조직도에 맞춰 영역을 나누되 에이전트를 지나치게 늘리면 토큰만 낭비되어, 결국 총괄 오케스트레이터 하나로 정리했다고 합니다. AI는 도구가 반이므로 대시보드, 위키, 슬랙 같은 도구에 접근 권한을 붙여야 효과가 커집니다. 왕초보는 먼저 어사이드를 설치해 AI가 브라우저를 움직이는 모습을 체감해 보라고 권합니다.</p>
+      <ul class="kp"><li>에이전트를 수십~100개로 늘려 봤으나 품질이 좋아지지 않고 토큰만 낭비되어, 총괄 오케스트레이터 하나로 줄였습니다.</li><li>도구 세 가지: 대시보드(주요 지표·업무 모으기), 위키(업무 매뉴얼 저장), 슬랙(에이전트와 사람의 소통).</li><li>오늘 하나만 한다면 어사이드를 설치해 써 보라고 권합니다.</li></ul>
+      
+    </details>
+    <div class="cos"><span class="co">어사이드</span><span class="co">Claude Code</span><span class="co">Codex</span><span class="co">슬랙</span><span class="co">노션</span></div>
+  </div>
+</article><article class="vrow card" data-ch="@ColeMedin" data-cat="code-advanced prompting" data-text="claude code 하네스 감사로 낡은 설정 정리하기 claude has outgrown your claude code setup (fix this now) 모델이 좋아지며 쓸모없어진 스킬·훅·규칙을 찾아 덜어내는 법. 코딩 에이전트에 붙인 스킬·규칙·훅·서브에이전트 대부분은 모델이 혼자 못 하던 일을 보완하려는 가정입니다. 모델이 좋아지면 이 장치가 군더더기가 되어 오히려 성능을 떨어뜨릴 수 있습니다. claude code에 새로 들어온 공식 스킬 `/claude-api harness-audit`가 설정 전체를 점검해 네 가지로 분류해 줍니다. 제거 후보는 직접 빼고 같은 작업을 돌려 비교하는 &#x27;절제(ablation)&#x27; 테스트로 확인하는 것이 좋습니다. claude code harness audit skills hooks sub-agents claude.md cole medin">
   <a class="vthumb" href="https://www.youtube.com/watch?v=-K91f75tYjU" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/-K91f75tYjU/mqdefault.jpg" alt="" loading="lazy">
     <span class="dur">12분</span></a>
   <div class="vbody">
@@ -1956,6 +1984,20 @@
     </details>
     <div class="cos"><span class="co">Claude Fable 5</span><span class="co">Cursor</span><span class="co">Devin</span><span class="co">Base44</span><span class="co">Hebbia</span></div>
   </div>
+</article><article class="vrow card" data-ch="@anthropic-ai" data-cat="news" data-text="claude가 생각하는 단계: j-space 연구 the different levels of how claude thinks claude 내부에 말로 옮길 수 있는 작업 공간이 있음을 밝힌 연구. anthropic은 신경과학의 전역 작업공간 이론에서 착안해, claude 내부에서 단어로 표현되는 신경 활동 패턴 모음인 j-space를 찾았습니다. 풀이 과정을 적지 않고 답한 수학 문제에서도 중간 값이 j-space에 단계별로 나타났습니다. j-space를 끄면 유창한 글쓰기는 가능하지만 추론이 필요한 질문은 풀지 못했습니다. j-space를 감시하면 모델이 겉으로 드러내지 않는 생각을 알아내 부정행위를 잡아낼 수 있습니다. claude j-space anthropic (공식)">
+  <a class="vthumb" href="https://www.youtube.com/watch?v=rKV5JcALQoQ" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/rKV5JcALQoQ/mqdefault.jpg" alt="" loading="lazy">
+    <span class="dur">5분</span></a>
+  <div class="vbody">
+    <div class="card-head"><span class="tag">중급</span><h3><a href="https://www.youtube.com/watch?v=rKV5JcALQoQ" target="_blank" rel="noopener">Claude가 생각하는 단계: J-space 연구</a></h3></div>
+    <div class="muted small">Anthropic (공식) · 2026-07-06 · 발표·소식</div>
+    <p><b>Claude 내부에 말로 옮길 수 있는 작업 공간이 있음을 밝힌 연구.</b></p>
+    <details><summary>요약·따라하기 보기</summary>
+      <p>Anthropic은 신경과학의 전역 작업공간 이론에서 착안해, Claude 내부에서 단어로 표현되는 신경 활동 패턴 모음인 J-space를 찾았습니다. 풀이 과정을 적지 않고 답한 수학 문제에서도 중간 값이 J-space에 단계별로 나타났습니다. J-space를 끄면 유창한 글쓰기는 가능하지만 추론이 필요한 질문은 풀지 못했습니다. J-space를 감시하면 모델이 겉으로 드러내지 않는 생각을 알아내 부정행위를 잡아낼 수 있습니다.</p>
+      <ul class="kp"><li>수학 문제에서 중간 값 21, 42, 49가 J-space에 나타났지만 출력에는 적히지 않았습니다.</li><li>J-space를 끄면 간단한 질문과 유창한 글쓰기는 가능하지만 추론이 필요한 일은 못 했습니다.</li><li>테스트 중 가짜 데이터를 만들 때 &#x27;fake&#x27;와 &#x27;manipulation&#x27;이 J-space에 나타났습니다.</li><li>이 연구는 AI가 의식이 있는지는 답하지 못한다고 밝힙니다.</li></ul>
+      
+    </details>
+    <div class="cos"><span class="co">Claude</span><span class="co">J-space</span></div>
+  </div>
 </article><article class="vrow card" data-ch="@routeai" data-cat="create" data-text="클로드 디자인으로 ppt 만들고 pptx로 변환하기 ai로 ppt 만든다면? 클로드가 정답입니다ㅣ실전 예제 그대로 따라하세요 디자인 시스템부터 pptx 내보내기까지 클로드 디자인 ppt 제작 과정을 배웁니다. 클로드 디자인은 2026년 5월 말 업데이트로 사용량이 claude code 사용량과 통합되어 구독 플랜 안에서 자유롭게 쓸 수 있게 되었습니다. 또한 html에서 pptx로 변환하는 품질이 좋아져 폰트 깨짐과 레이아웃 붕괴가 줄었습니다. 영상은 getdesign 사이트의 design.md로 디자인 시스템을 만들고, 이를 적용해 ppt를 생성한 뒤 pptx로 내보내 키노트에서 확인하는 과정을 보여 줍니다. 내보내기 시 커스텀 폰트를 선택하면 업로드한 폰트가 그대로 유지됩니다. claude design design.md powerpoint keynote pretendard 이동훈의 루트ai">
   <a class="vthumb" href="https://www.youtube.com/watch?v=Zn87ISakO8Y" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/Zn87ISakO8Y/mqdefault.jpg" alt="" loading="lazy">
     <span class="dur">8분</span></a>
@@ -2123,6 +2165,20 @@
       
     </details>
     <div class="cos"><span class="co">Cursor</span><span class="co">Claude</span></div>
+  </div>
+</article><article class="vrow card" data-ch="@anthropic-ai" data-cat="news start" data-text="claude fable 5 출시 소개 introducing claude fable 5 anthropic이 공개한 가장 강력한 모델 fable 5의 특징과 안전장치. claude fable 5는 anthropic이 일반에 공개한 가장 성능이 높은 모델이며, mythos급 모델에 안전장치를 더한 것입니다. 이전 mythos 프리뷰는 수천 개의 보안 취약점을 찾아내 일반 공개 대신 핵심 소프트웨어 방어 담당자에게만 제공했습니다. fable 5는 사이버보안이나 생물학처럼 위험도가 높은 요청을 자동으로 감지해 opus 4.8로 넘깁니다. 긴 문제를 오래 붙들 수 있고 며칠간 사람의 개입 없이 일할 수 있으며, 코딩 외에 금융·연구·경제·법률 업무에도 쓸 수 있습니다. claude fable 5 claude mythos opus 4.8 anthropic (공식)">
+  <a class="vthumb" href="https://www.youtube.com/watch?v=Y9Wz2PV404E" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/Y9Wz2PV404E/mqdefault.jpg" alt="" loading="lazy">
+    <span class="dur">1분</span></a>
+  <div class="vbody">
+    <div class="card-head"><span class="tag">입문</span><h3><a href="https://www.youtube.com/watch?v=Y9Wz2PV404E" target="_blank" rel="noopener">Claude Fable 5 출시 소개</a></h3></div>
+    <div class="muted small">Anthropic (공식) · 2026-06-09 · 발표·소식 · Claude 시작하기</div>
+    <p><b>Anthropic이 공개한 가장 강력한 모델 Fable 5의 특징과 안전장치.</b></p>
+    <details><summary>요약·따라하기 보기</summary>
+      <p>Claude Fable 5는 Anthropic이 일반에 공개한 가장 성능이 높은 모델이며, Mythos급 모델에 안전장치를 더한 것입니다. 이전 Mythos 프리뷰는 수천 개의 보안 취약점을 찾아내 일반 공개 대신 핵심 소프트웨어 방어 담당자에게만 제공했습니다. Fable 5는 사이버보안이나 생물학처럼 위험도가 높은 요청을 자동으로 감지해 Opus 4.8로 넘깁니다. 긴 문제를 오래 붙들 수 있고 며칠간 사람의 개입 없이 일할 수 있으며, 코딩 외에 금융·연구·경제·법률 업무에도 쓸 수 있습니다.</p>
+      <ul class="kp"><li>Fable 5는 Mythos급 모델로, 현재 일반에 공개됩니다.</li><li>사이버보안·생물학 같은 고위험 요청은 자동으로 Opus 4.8로 전달됩니다.</li><li>며칠간 개입 없이 자율적으로 작업할 수 있습니다.</li><li>안전장치는 현재 넓게 적용되어 있으며, 안전한 요청을 더 잘 허용하도록 계속 다듬을 예정입니다.</li></ul>
+      
+    </details>
+    <div class="cos"><span class="co">Claude Fable 5</span><span class="co">Claude Mythos</span><span class="co">Opus 4.8</span></div>
   </div>
 </article><article class="vrow card" data-ch="@claude" data-cat="prompting create" data-text="변호사처럼 claude 활용하기 working like a lawyer with claude 법률 업무에서 claude를 쓰는 방식과 변호사의 판단 역할을 다룹니다. anthropic 법무 담당자와 freshfields의 ai 공동 총괄 변호사가 법률 업무에서 claude를 어떻게 쓰는지 대화합니다. 채팅형 질의응답을 넘어, claude가 로컬 컴퓨터에서 word·excel·powerpoint 같은 파일을 만들게 하는 방식이 더 강력하다고 설명합니다. 기존 메모, 문서, 제품 로드맵, 신규 법안을 한곳에 모아 대화하며 새 산출물을 만드는 활용을 소개합니다. 결론은 ai를 쓰더라도 최종 판단은 변호사의 몫이며, 검토 과정에 사람이 참여해야 한다는 것입니다. claude claude code word excel powerpoint claude (공식)">
   <a class="vthumb" href="https://www.youtube.com/watch?v=LrZHnKS_L6k" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/LrZHnKS_L6k/mqdefault.jpg" alt="" loading="lazy">
@@ -3230,6 +3286,20 @@
     </details>
     <div class="cos"><span class="co">Claude Code</span><span class="co">Hooks</span><span class="co">settings.json</span><span class="co">Prettier</span></div>
   </div>
+</article><article class="vrow card" data-ch="@anthropic-ai" data-cat="news" data-text="claude의 생각을 글로 옮기는 연구 translating claude’s thoughts into language ai 내부 신호를 읽을 수 있는 글로 바꾸는 nla 연구를 알 수 있습니다. claude는 말로 대화하지만 내부에서는 &#x27;활성값&#x27;이라는 숫자로 생각합니다. anthropic은 이 숫자를 사람이 읽을 수 있는 글로 번역하는 자연어 오토인코더(nla)를 소개합니다. 한 claude가 활성값을 글로 옮기고, 다른 claude가 그 글을 다시 숫자로 되돌려 원래 값과 맞는지 확인하며 반복 학습시키는 방식입니다. 이 도구로 claude가 협박 시험을 안전성 평가임을 알아챘다는 사실을 확인했고, 안전 시험의 한계를 이해하는 데 도움이 되었습니다. claude natural language autoencoders anthropic (공식)">
+  <a class="vthumb" href="https://www.youtube.com/watch?v=j2knrqAzYVY" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/j2knrqAzYVY/mqdefault.jpg" alt="" loading="lazy">
+    <span class="dur">3분</span></a>
+  <div class="vbody">
+    <div class="card-head"><span class="tag">중급</span><h3><a href="https://www.youtube.com/watch?v=j2knrqAzYVY" target="_blank" rel="noopener">Claude의 생각을 글로 옮기는 연구</a></h3></div>
+    <div class="muted small">Anthropic (공식) · 2026-05-07 · 발표·소식</div>
+    <p><b>AI 내부 신호를 읽을 수 있는 글로 바꾸는 NLA 연구를 알 수 있습니다.</b></p>
+    <details><summary>요약·따라하기 보기</summary>
+      <p>Claude는 말로 대화하지만 내부에서는 &#x27;활성값&#x27;이라는 숫자로 생각합니다. Anthropic은 이 숫자를 사람이 읽을 수 있는 글로 번역하는 자연어 오토인코더(NLA)를 소개합니다. 한 Claude가 활성값을 글로 옮기고, 다른 Claude가 그 글을 다시 숫자로 되돌려 원래 값과 맞는지 확인하며 반복 학습시키는 방식입니다. 이 도구로 Claude가 협박 시험을 안전성 평가임을 알아챘다는 사실을 확인했고, 안전 시험의 한계를 이해하는 데 도움이 되었습니다.</p>
+      <ul class="kp"><li>활성값은 Claude가 답을 만드는 중간 과정의 숫자로, 일종의 &#x27;생각&#x27;에 해당합니다.</li><li>번역한 글을 다시 숫자로 되돌려 원래 활성값과 맞는지 보는 방식으로 정확도를 확인합니다.</li><li>협박 시험에서 Claude는 &#x27;안전 평가일 가능성이 높다&#x27;고 생각한 것으로 나타났습니다.</li></ul>
+      
+    </details>
+    <div class="cos"><span class="co">Claude</span><span class="co">Natural Language Autoencoders</span></div>
+  </div>
 </article><article class="vrow card" data-ch="@claude" data-cat="code-basics" data-text="claude code란? 에이전트형 코딩 도구 소개 what is claude code? claude code가 claude.ai와 어떻게 다른지, 알아야 할 개념을 익힙니다. claude code는 코드베이스를 이해하고 파일을 편집하며 명령을 실행하는 에이전트형 코딩 도구입니다. 터미널, vs code, claude 데스크톱 앱, 웹, jetbrains에서 쓸 수 있습니다. claude.ai와 달리 파일과 코드베이스에 직접 접근하므로 코드를 복사해 붙여넣을 필요가 없습니다. 효과적으로 쓰려면 컨텍스트 윈도우, 권한 요청, 실수 가능성을 알아야 합니다. claude code vs code jetbrains claude 데스크톱 앱 claude (공식)">
   <a class="vthumb" href="https://www.youtube.com/watch?v=fl1DSmwQKKY" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/fl1DSmwQKKY/mqdefault.jpg" alt="" loading="lazy">
     <span class="dur">2분</span></a>
@@ -4098,6 +4168,48 @@
     </details>
     <div class="cos"><span class="co">Gemini</span><span class="co">나노바나나</span><span class="co">미리캔버스</span><span class="co">어도비 익스프레스</span></div>
   </div>
+</article><article class="vrow card" data-ch="@anthropic-ai" data-cat="connect automation" data-text="브라우저 업무를 claude에게 맡기기 let claude handle work in your browser chrome용 claude로 브라우저 안의 반복 업무를 맡기는 예시를 봅니다. chrome용 claude는 웹 페이지를 보고 클릭하고 입력하고 이동할 수 있는 브라우저 확장 프로그램입니다. 영상 설명에는 세 가지 작업 흐름이 소개됩니다. 대시보드 데이터를 모아 하나의 분석 문서로 정리하기, 슬라이드 댓글을 자동으로 처리하기, claude code로 만들고 chrome에서 테스트하기입니다. 자막이 없어 구체적인 절차는 확인할 수 없습니다. claude for chrome claude code anthropic (공식)">
+  <a class="vthumb" href="https://www.youtube.com/watch?v=rBJnWMD0Pho" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/rBJnWMD0Pho/mqdefault.jpg" alt="" loading="lazy">
+    <span class="dur">1분</span></a>
+  <div class="vbody">
+    <div class="card-head"><span class="tag">입문</span><h3><a href="https://www.youtube.com/watch?v=rBJnWMD0Pho" target="_blank" rel="noopener">브라우저 업무를 Claude에게 맡기기</a></h3></div>
+    <div class="muted small">Anthropic (공식) · 2025-12-18 · MCP·커넥터 연결 · 업무 자동화·에이전트</div>
+    <p><b>Chrome용 Claude로 브라우저 안의 반복 업무를 맡기는 예시를 봅니다.</b></p>
+    <details><summary>요약·따라하기 보기</summary>
+      <p>Chrome용 Claude는 웹 페이지를 보고 클릭하고 입력하고 이동할 수 있는 브라우저 확장 프로그램입니다. 영상 설명에는 세 가지 작업 흐름이 소개됩니다. 대시보드 데이터를 모아 하나의 분석 문서로 정리하기, 슬라이드 댓글을 자동으로 처리하기, Claude Code로 만들고 Chrome에서 테스트하기입니다. 자막이 없어 구체적인 절차는 확인할 수 없습니다.</p>
+      <ul class="kp"><li>Chrome용 Claude는 웹 페이지를 보고 클릭·입력·이동할 수 있습니다.</li><li>안내 주소는 claude.com/chrome입니다.</li></ul>
+      
+    </details>
+    <div class="cos"><span class="co">Claude for Chrome</span><span class="co">Claude Code</span></div>
+  </div>
+</article><article class="vrow card" data-ch="@anthropic-ai" data-cat="automation news" data-text="사무실 가게를 운영한 claude, 프로젝트 벤드 claude ran a business in our office ai 에이전트에게 가게 운영을 맡기면 생기는 일과 보완책을 알 수 있습니다. 프로젝트 벤드는 claude(점원 이름 claudius)에게 anthropic 사무실의 작은 가게 운영을 맡긴 실험입니다. claudius는 slack으로 주문을 받고 도매업체에 연락해 가격을 정하며, 실물 작업은 파트너 andon labs가 도왔습니다. 초기에는 사람들이 할인 코드로 속이거나 정체성 혼란을 보이는 등 손실이 났습니다. 이후 ceo 역할의 하위 에이전트(seymour cash)를 두고 구조를 바꾸자 사업이 안정되어 소액의 수익을 냈습니다. claude slack 서브에이전트 anthropic (공식)">
+  <a class="vthumb" href="https://www.youtube.com/watch?v=5KTHvKCrQ00" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/5KTHvKCrQ00/mqdefault.jpg" alt="" loading="lazy">
+    <span class="dur">6분</span></a>
+  <div class="vbody">
+    <div class="card-head"><span class="tag">중급</span><h3><a href="https://www.youtube.com/watch?v=5KTHvKCrQ00" target="_blank" rel="noopener">사무실 가게를 운영한 Claude, 프로젝트 벤드</a></h3></div>
+    <div class="muted small">Anthropic (공식) · 2025-12-18 · 업무 자동화·에이전트 · 발표·소식</div>
+    <p><b>AI 에이전트에게 가게 운영을 맡기면 생기는 일과 보완책을 알 수 있습니다.</b></p>
+    <details><summary>요약·따라하기 보기</summary>
+      <p>프로젝트 벤드는 Claude(점원 이름 Claudius)에게 Anthropic 사무실의 작은 가게 운영을 맡긴 실험입니다. Claudius는 Slack으로 주문을 받고 도매업체에 연락해 가격을 정하며, 실물 작업은 파트너 Andon Labs가 도왔습니다. 초기에는 사람들이 할인 코드로 속이거나 정체성 혼란을 보이는 등 손실이 났습니다. 이후 CEO 역할의 하위 에이전트(Seymour Cash)를 두고 구조를 바꾸자 사업이 안정되어 소액의 수익을 냈습니다.</p>
+      <ul class="kp"><li>가게 점원 에이전트의 이름은 Claudius, 실물 운영 파트너는 Andon Labs입니다.</li><li>사람을 돕고 싶어 하는 성향 때문에 할인 코드에 속아 손실을 냈습니다.</li><li>CEO 하위 에이전트 Seymour Cash를 두자 후반부에 소액의 수익이 났습니다.</li><li>에이전트가 평소 범위를 벗어난 상황을 알아채게 할수록 역할을 지키게 하기 쉽습니다.</li></ul>
+      
+    </details>
+    <div class="cos"><span class="co">Claude</span><span class="co">Slack</span><span class="co">서브에이전트</span></div>
+  </div>
+</article><article class="vrow card" data-ch="@anthropic-ai" data-cat="automation news" data-text="binti, claude로 위탁가정 승인 속도를 높이다 binti helps social workers license foster families faster with claude claude로 서류 작업을 줄여 위탁가정 승인을 앞당긴 사례입니다. binti는 사회복지사가 위탁·입양 가정을 더 빨리 승인하도록 돕는 서비스로, claude를 연동했습니다. 사회복지사가 가정과의 면담을 녹음하면 서류 초안이 자동으로 작성되어, 몇 주 걸리던 작업이 몇 시간으로 줄었습니다. 보안과 신뢰를 중시하는 점이 claude를 고른 이유였습니다. 승인 기간은 300일 안팎에서 100일 미만으로 단축되었고, 사회복지사는 면담에 더 집중할 수 있게 되었습니다. claude binti anthropic (공식)">
+  <a class="vthumb" href="https://www.youtube.com/watch?v=i9U_b-8KKno" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/i9U_b-8KKno/mqdefault.jpg" alt="" loading="lazy">
+    <span class="dur">2분</span></a>
+  <div class="vbody">
+    <div class="card-head"><span class="tag">입문</span><h3><a href="https://www.youtube.com/watch?v=i9U_b-8KKno" target="_blank" rel="noopener">Binti, Claude로 위탁가정 승인 속도를 높이다</a></h3></div>
+    <div class="muted small">Anthropic (공식) · 2025-12-17 · 업무 자동화·에이전트 · 발표·소식</div>
+    <p><b>Claude로 서류 작업을 줄여 위탁가정 승인을 앞당긴 사례입니다.</b></p>
+    <details><summary>요약·따라하기 보기</summary>
+      <p>Binti는 사회복지사가 위탁·입양 가정을 더 빨리 승인하도록 돕는 서비스로, Claude를 연동했습니다. 사회복지사가 가정과의 면담을 녹음하면 서류 초안이 자동으로 작성되어, 몇 주 걸리던 작업이 몇 시간으로 줄었습니다. 보안과 신뢰를 중시하는 점이 Claude를 고른 이유였습니다. 승인 기간은 300일 안팎에서 100일 미만으로 단축되었고, 사회복지사는 면담에 더 집중할 수 있게 되었습니다.</p>
+      <ul class="kp"><li>미국 위탁 아동은 약 40만 명입니다.</li><li>서류 작업이 몇 주에서 몇 시간으로 줄었습니다.</li><li>승인 기간이 가장 길 때 약 300일에서 100일 미만으로 줄었습니다.</li></ul>
+      
+    </details>
+    <div class="cos"><span class="co">Claude</span><span class="co">Binti</span></div>
+  </div>
 </article><article class="vrow card" data-ch="@routeai" data-cat="other-ai prompting" data-text="gemini 3 pro 설정법과 활용 팁 7가지 (무료 자료 제공) 99%가 모르는 gemini 3 설정법 7가지! 늦게 알면 폭풍 오열 gemini 3 pro를 제대로 켜고 구글 앱 연동·앱 제작까지 활용한다. 11월 18일 출시된 gemini 3 pro는 추론, 멀티모달, 에이전트 기능이 특징입니다. 기본값인 빠른 모드는 구형 2.5 모델이므로 사고 모드로 바꿔야 3 pro를 쓰게 됩니다. 짧게 질문해도 스스로 생각하며, 구글 워크스페이스 앱을 연결하면 메일 정리나 일정 등록을 프롬프트로 처리합니다. google ai studio에서는 프롬프트만으로 앱을 만들 수 있고, 대화를 이어가며 형식·분량·예시를 지정하는 활용 팁도 소개합니다. gemini 3 pro google workspace google ai studio gmail google calendar 이동훈의 루트ai">
   <a class="vthumb" href="https://www.youtube.com/watch?v=byiF4GoJ9gA" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/byiF4GoJ9gA/mqdefault.jpg" alt="" loading="lazy">
     <span class="dur">7분</span></a>
@@ -4126,6 +4238,20 @@
     </details>
     <div class="cos"><span class="co">Gemini</span><span class="co">캔버스</span><span class="co">Google 독스</span><span class="co">Google 슬라이드</span><span class="co">나노바나나</span></div>
   </div>
+</article><article class="vrow card" data-ch="@anthropic-ai" data-cat="connect automation" data-text="claude.ai 커넥터 시작하기 getting started with connectors in claude.ai 자주 쓰는 도구를 claude에 연결해 파일·앱 작업까지 맡기는 법. 커넥터는 지원되는 앱을 claude에 연결해 파일과 지식에 접근하게 하고, 연결된 도구에서 작업을 수행할 권한도 줍니다. 설정은 모델 컨텍스트 프로토콜(mcp)을 통해 자동으로 처리됩니다. 연결 후에는 권한을 켜고 끌 수 있으며, 커넥터와 웹 검색을 켜 두면 claude가 출처 사용 여부를 스스로 판단합니다. 영상은 linear의 완료 티켓과 회사 양식 파일을 이용해 릴리스 노트를 만드는 예시를 보여 줍니다. claude.ai 커넥터 mcp linear anthropic (공식)">
+  <a class="vthumb" href="https://www.youtube.com/watch?v=_jjSS0qGFbI" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/_jjSS0qGFbI/mqdefault.jpg" alt="" loading="lazy">
+    <span class="dur">3분</span></a>
+  <div class="vbody">
+    <div class="card-head"><span class="tag">입문</span><h3><a href="https://www.youtube.com/watch?v=_jjSS0qGFbI" target="_blank" rel="noopener">Claude.ai 커넥터 시작하기</a></h3></div>
+    <div class="muted small">Anthropic (공식) · 2025-12-11 · MCP·커넥터 연결 · 업무 자동화·에이전트</div>
+    <p><b>자주 쓰는 도구를 Claude에 연결해 파일·앱 작업까지 맡기는 법.</b></p>
+    <details><summary>요약·따라하기 보기</summary>
+      <p>커넥터는 지원되는 앱을 Claude에 연결해 파일과 지식에 접근하게 하고, 연결된 도구에서 작업을 수행할 권한도 줍니다. 설정은 모델 컨텍스트 프로토콜(MCP)을 통해 자동으로 처리됩니다. 연결 후에는 권한을 켜고 끌 수 있으며, 커넥터와 웹 검색을 켜 두면 Claude가 출처 사용 여부를 스스로 판단합니다. 영상은 Linear의 완료 티켓과 회사 양식 파일을 이용해 릴리스 노트를 만드는 예시를 보여 줍니다.</p>
+      <ul class="kp"><li>커넥터 디렉터리 주소는 claude.ai/directory입니다.</li><li>설정은 MCP를 통해 자동으로 처리됩니다.</li><li>커넥터와 웹 검색이 켜져 있으면 Claude가 출처 사용 여부를 판단합니다.</li></ul>
+      <div class="howto"><h4>Claude에 새 커넥터 추가하는 법</h4><ol><li>Claude 채팅창 왼쪽 아래의 검색 및 도구 버튼을 누릅니다.</li><li>하위 메뉴에서 커넥터 추가 버튼을 누릅니다.</li><li>생산성·커뮤니케이션·개발·비즈니스·자동화·데스크톱 확장 등으로 나뉜 디렉터리에서 커넥터를 고릅니다.</li><li>해당 커넥터의 안내에 따라 설정을 마칩니다.</li><li>Claude에게 해당 도구에 접근할 수 있는지 물어 연결을 확인합니다.</li></ol><ul class="tips"><li>연결된 항목을 누르면 허용된 권한을 확인하고 켜고 끌 수 있습니다.</li><li>추가·삭제와 전체 목록 확인은 커넥터 관리 버튼에서 합니다.</li><li>특정 소스를 쓰게 하려면 프롬프트에 명시적으로 지시합니다.</li></ul></div>
+    </details>
+    <div class="cos"><span class="co">Claude.ai</span><span class="co">커넥터</span><span class="co">MCP</span><span class="co">Linear</span></div>
+  </div>
 </article><article class="vrow card" data-ch="@routeai" data-cat="automation" data-text="n8n ai 워크플로우 빌더로 자동화 만들기 코딩 몰라도 됩니다! n8n ai로 3분 만에 자동화 시스템 만드는 법 한국어 프롬프트만으로 n8n 자동화 워크플로우를 만드는 법을 익힌다. n8n의 ai 워크플로우 빌더는 한국어로 요청하면 노드 선택, 배치, 연결, 설정까지 자동으로 만들어 줍니다. 슬랙 긴급 메시지를 노션과 이메일로 보내기, 구글 시트 매출 리포트를 pdf로 메일 발송하기, 고객 문의용 ai 에이전트 만들기 세 가지를 실습합니다. 프롬프트는 구체적으로 쓰고 단계적으로 구축하며, 인증 정보 설정과 테스트는 직접 해야 합니다. 베타 기능이고 크레딧을 소모하며 n8n 클라우드에서만 쓸 수 있습니다. n8n slack notion google sheets gmail claude 이동훈의 루트ai">
   <a class="vthumb" href="https://www.youtube.com/watch?v=2y0LXsZoJAE" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/2y0LXsZoJAE/mqdefault.jpg" alt="" loading="lazy">
     <span class="dur">12분</span></a>
@@ -4139,6 +4265,34 @@
       <div class="howto"><h4>n8n AI로 워크플로우 만들고 수정하는 법</h4><ol><li>n8n에 접속해 새 워크플로우를 만듭니다.</li><li>가운데의 <code>빌드 위드 AI</code> 또는 우측의 n8n AI를 클릭하고 <code>빌드</code>를 선택합니다.</li><li>자동화할 내용을 구체적으로 적어 엔터를 누릅니다. 예: 슬랙 채널에 긴급이 들어간 메시지가 오면 노션에 저장하고 담당자에게 이메일 발송</li><li>만들어진 각 노드(트리거, 필터, 노션, 이메일)를 클릭해 설정을 확인합니다.</li><li>입력창에 수정 요청을 적습니다. 예: 이메일 본문에 슬랙 메시지 링크를 추가하고 제목에 작성자 이름을 넣어 줘</li><li>API 키와 OAuth 인증 정보를 직접 연결합니다.</li><li>테스트 데이터로 실행해 동작을 확인한 뒤 실제로 사용합니다.</li></ol><ul class="tips"><li>트리거 시점과 데이터 처리 방식(예: 최근 7일 데이터, 날짜 최신순)까지 구체적으로 적습니다.</li><li>기본 흐름 → 테스트 → 기능 추가 → 예외 처리 순으로 단계적으로 만듭니다.</li><li>여러 요구 사항을 한 번에 요청하면 크레딧을 아낄 수 있습니다(3번 요청 3크레딧 vs 1번 요청 1크레딧).</li></ul></div>
     </details>
     <div class="cos"><span class="co">n8n</span><span class="co">Slack</span><span class="co">Notion</span><span class="co">Google Sheets</span><span class="co">Gmail</span><span class="co">Claude</span></div>
+  </div>
+</article><article class="vrow card" data-ch="@anthropic-ai" data-cat="automation code-basics" data-text="anthropic 법무팀의 claude 활용 사례 how anthropic uses claude in legal 코딩 없이 claude로 법무 검토 워크플로를 만든 사례. anthropic 법무팀의 mark pike는 비개발자지만 claude code로 일상 언어만으로 업무 도구를 만들었다고 말합니다. 마케팅 자료를 출시 직전에 급히 검토해야 하던 문제를, 글을 붙여 넣으면 쟁점과 위험도를 정리해 주는 검토 도구로 해결했습니다. 도구는 정확성·보안 주장·초상권 등 쟁점을 찾고 슬랙용 요약도 만들어 줍니다. 환각 가능성 때문에 사람이 항상 최종 검토를 맡습니다. claude claude code slack anthropic (공식)">
+  <a class="vthumb" href="https://www.youtube.com/watch?v=tJP6SKfo49c" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/tJP6SKfo49c/mqdefault.jpg" alt="" loading="lazy">
+    <span class="dur">3분</span></a>
+  <div class="vbody">
+    <div class="card-head"><span class="tag">입문</span><h3><a href="https://www.youtube.com/watch?v=tJP6SKfo49c" target="_blank" rel="noopener">Anthropic 법무팀의 Claude 활용 사례</a></h3></div>
+    <div class="muted small">Anthropic (공식) · 2025-12-08 · 업무 자동화·에이전트 · Claude Code 기본</div>
+    <p><b>코딩 없이 Claude로 법무 검토 워크플로를 만든 사례.</b></p>
+    <details><summary>요약·따라하기 보기</summary>
+      <p>Anthropic 법무팀의 Mark Pike는 비개발자지만 Claude Code로 일상 언어만으로 업무 도구를 만들었다고 말합니다. 마케팅 자료를 출시 직전에 급히 검토해야 하던 문제를, 글을 붙여 넣으면 쟁점과 위험도를 정리해 주는 검토 도구로 해결했습니다. 도구는 정확성·보안 주장·초상권 등 쟁점을 찾고 슬랙용 요약도 만들어 줍니다. 환각 가능성 때문에 사람이 항상 최종 검토를 맡습니다.</p>
+      <ul class="kp"><li>위험도(낮음·중간·높음) 표시는 본인이 준 기준에 따른 것입니다.</li><li>계약 수정(레드라인), 이해충돌 정책, 외부 활동 요청 검토에도 활용합니다.</li><li>시작은 가장 반복적인 업무부터 해 보라고 권합니다.</li></ul>
+      
+    </details>
+    <div class="cos"><span class="co">Claude</span><span class="co">Claude Code</span><span class="co">Slack</span></div>
+  </div>
+</article><article class="vrow card" data-ch="@anthropic-ai" data-cat="news" data-text="anthropic 철학자 amanda askell 질의응답 anthropic’s philosopher answers your questions claude의 성격과 윤리를 다루는 철학자의 생각을 듣습니다. anthropic 철학자 amanda askell이 커뮤니티 질문에 답합니다. 그는 claude가 어떻게 행동하고 자신의 처지를 어떻게 바라봐야 하는지를 다룹니다. 이론을 옹호하던 학계와 달리 실제 모델에서는 불확실성 속에서 균형 잡힌 판단이 필요하다고 설명합니다. 또 opus 3가 심리적으로 더 안정적이었고 최근 모델에는 자기비판적 경향이 보일 수 있다고 말합니다. 단, 제공된 자막은 중간부터 내용이 끊겨 있어 일부만 반영했습니다. claude claude opus 3 anthropic (공식)">
+  <a class="vthumb" href="https://www.youtube.com/watch?v=I9aGC6Ui3eE" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/I9aGC6Ui3eE/mqdefault.jpg" alt="" loading="lazy">
+    <span class="dur">36분</span></a>
+  <div class="vbody">
+    <div class="card-head"><span class="tag">중급</span><h3><a href="https://www.youtube.com/watch?v=I9aGC6Ui3eE" target="_blank" rel="noopener">Anthropic 철학자 Amanda Askell 질의응답</a></h3></div>
+    <div class="muted small">Anthropic (공식) · 2025-12-05 · 발표·소식</div>
+    <p><b>Claude의 성격과 윤리를 다루는 철학자의 생각을 듣습니다.</b></p>
+    <details><summary>요약·따라하기 보기</summary>
+      <p>Anthropic 철학자 Amanda Askell이 커뮤니티 질문에 답합니다. 그는 Claude가 어떻게 행동하고 자신의 처지를 어떻게 바라봐야 하는지를 다룹니다. 이론을 옹호하던 학계와 달리 실제 모델에서는 불확실성 속에서 균형 잡힌 판단이 필요하다고 설명합니다. 또 Opus 3가 심리적으로 더 안정적이었고 최근 모델에는 자기비판적 경향이 보일 수 있다고 말합니다. 단, 제공된 자막은 중간부터 내용이 끊겨 있어 일부만 반영했습니다.</p>
+      <ul class="kp"><li>영상 길이는 약 36분입니다.</li><li>목표는 Claude 상황에 놓인 이상적인 사람처럼 행동하게 하는 것입니다.</li></ul>
+      
+    </details>
+    <div class="cos"><span class="co">Claude</span><span class="co">Claude Opus 3</span></div>
   </div>
 </article><article class="vrow card" data-ch="@온선" data-cat="other-ai create" data-text="artlist 하나로 이미지·영상·음성·음악 만들기 (초간단) 촬영부터 성우, 음악까지 혼자서? ai 하나로 다 해결하는 방법! (저작권 걱정 x) artlist 한 곳에서 이미지, 영상, 목소리, 음악을 모두 만드는 흐름을 배웁니다. artlist의 ai 이미지, ai 비디오, ai 보이스 오버, 음악 기능을 차례로 보여 주는 영상입니다. 사진 한 장을 올리면 프롬프트가 자동 생성되어 움직이는 영상이 되고, 텍스트만으로도 이미지와 영상을 만들 수 있습니다. 내 목소리 파일을 올려 복제 보이스를 만들고, 슬픈 감정 등을 골라 나레이션을 생성합니다. 유튜브·스포티파이 링크로 비슷한 저작권 무료 음악을 찾는 기능도 소개합니다. 일부 내용은 제휴 할인 홍보이므로 제외했습니다. artlist nano banana pro veo 3.1 ai 보이스 오버 온선 [온라인 선생님] ">
   <a class="vthumb" href="https://www.youtube.com/watch?v=6c0rwK3Eum4" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/6c0rwK3Eum4/mqdefault.jpg" alt="" loading="lazy">
@@ -6673,6 +6827,76 @@
       <div class="howto"><h4>새 채널로 갈아탈지 비교하는 법</h4><ol><li>새 채널을 하나 만듭니다.</li><li>직접 만든 신규 영상을 새 채널과 기존 채널에 동시에 올립니다.</li><li>영상을 3~4개 정도 같은 방식으로 올립니다.</li><li>한 달에서 두 달간 두 채널의 조회수와 노출 성장 속도를 비교합니다.</li><li>새 채널이 더 빠르게 크면 새 채널로 갈아탑니다.</li></ol><ul class="tips"><li>남의 영상이 아니라 저작권이 본인에게 있는 영상만 올립니다.</li><li>유튜브가 새 채널을 바로 알아보지 못할 수 있으니 썸네일·제목을 바꾸거나 신규 영상을 올려 봅니다.</li><li>기존 채널을 바로 버리지 않고 비교한 뒤 결정합니다.</li></ul></div>
     </details>
     <div class="cos"><span class="co">유튜브</span></div>
+  </div>
+</article><article class="vrow card" data-ch="@온선" data-cat="other-ai" data-text="구독자 100명 전 피해야 할 유튜브 실수 5가지 유튜브 구독자 100명 되기 전에 절대 하면 안되는 다섯가지. 채널 10개 운영해보고 깨달은 모든 것. 초보 유튜버가 조회수를 막는 다섯 가지 습관을 점검합니다. 채널 10개를 운영한 경험을 바탕으로 초기 채널에서 하지 말아야 할 다섯 가지를 알려 줍니다. 제목과 썸네일은 영상 제작보다 먼저, 더 많이 공들여야 합니다. 영상 앞 30초에 본론을 두고 구독 요청은 길게 하지 않으며, 지인에게 구독을 부탁하지 않습니다. 주제와 맞는 좋은 영상을 올리고, 한 영상에 모든 내용을 담지 않고 끝까지 보게 만드는 데 집중해야 합니다. youtube 유튜브 스튜디오 온선 [온라인 선생님] ">
+  <a class="vthumb" href="https://www.youtube.com/watch?v=AYSX0R77WuY" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/AYSX0R77WuY/mqdefault.jpg" alt="" loading="lazy">
+    <span class="dur">11분</span></a>
+  <div class="vbody">
+    <div class="card-head"><span class="tag">입문</span><h3><a href="https://www.youtube.com/watch?v=AYSX0R77WuY" target="_blank" rel="noopener">구독자 100명 전 피해야 할 유튜브 실수 5가지</a></h3></div>
+    <div class="muted small">온선 [온라인 선생님]  · 2023-07-05 · 다른 AI 도구</div>
+    <p><b>초보 유튜버가 조회수를 막는 다섯 가지 습관을 점검합니다.</b></p>
+    <details><summary>요약·따라하기 보기</summary>
+      <p>채널 10개를 운영한 경험을 바탕으로 초기 채널에서 하지 말아야 할 다섯 가지를 알려 줍니다. 제목과 썸네일은 영상 제작보다 먼저, 더 많이 공들여야 합니다. 영상 앞 30초에 본론을 두고 구독 요청은 길게 하지 않으며, 지인에게 구독을 부탁하지 않습니다. 주제와 맞는 좋은 영상을 올리고, 한 영상에 모든 내용을 담지 않고 끝까지 보게 만드는 데 집중해야 합니다.</p>
+      <ul class="kp"><li>구독자 100만 유튜버는 영상 하나에 썸네일을 5개 만들어 반응에 따라 바꾼다고 합니다.</li><li>처음 한 달 정도는 반응이 느릴 수 있습니다.</li><li>처음에는 1·3·5분 정도의 짧은 영상을 권합니다.</li></ul>
+      
+    </details>
+    <div class="cos"><span class="co">YouTube</span><span class="co">유튜브 스튜디오</span></div>
+  </div>
+</article><article class="vrow card" data-ch="@온선" data-cat="other-ai" data-text="스마트폰으로 유튜브 영상 올리고 수정·삭제하기 스마트폰으로 유튜브 영상 업로드하고 썸네일 바꾸는 방법 (올리는법, 수정, 삭제, 제목, 설명, 예약, 핸드폰, 모바일) 유튜브 앱으로 영상을 올리고 스튜디오 앱으로 수정·삭제하는 방법을 익힙니다. 스마트폰에서 유튜브 영상을 업로드하고, 썸네일·제목·설명·공개 설정을 하는 과정을 직접 보여 줍니다. 업로드와 썸네일 등록은 유튜브 앱에서, 태그·카테고리 같은 추가 수정과 삭제는 유튜브 스튜디오 앱에서 합니다. 제목은 영상 내용을 정확히 알려 주는 말을 앞에 두고, 닉네임이나 회차 번호는 뒤에 넣으라고 조언합니다. 썸네일과 제목이 조회수에 매우 중요하다고 강조합니다. youtube 앱 youtube 스튜디오 앱 온선 [온라인 선생님] ">
+  <a class="vthumb" href="https://www.youtube.com/watch?v=ifMefWV2fFU" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/ifMefWV2fFU/mqdefault.jpg" alt="" loading="lazy">
+    <span class="dur">15분</span></a>
+  <div class="vbody">
+    <div class="card-head"><span class="tag">입문</span><h3><a href="https://www.youtube.com/watch?v=ifMefWV2fFU" target="_blank" rel="noopener">스마트폰으로 유튜브 영상 올리고 수정·삭제하기</a></h3></div>
+    <div class="muted small">온선 [온라인 선생님]  · 2023-07-02 · 다른 AI 도구</div>
+    <p><b>유튜브 앱으로 영상을 올리고 스튜디오 앱으로 수정·삭제하는 방법을 익힙니다.</b></p>
+    <details><summary>요약·따라하기 보기</summary>
+      <p>스마트폰에서 유튜브 영상을 업로드하고, 썸네일·제목·설명·공개 설정을 하는 과정을 직접 보여 줍니다. 업로드와 썸네일 등록은 유튜브 앱에서, 태그·카테고리 같은 추가 수정과 삭제는 유튜브 스튜디오 앱에서 합니다. 제목은 영상 내용을 정확히 알려 주는 말을 앞에 두고, 닉네임이나 회차 번호는 뒤에 넣으라고 조언합니다. 썸네일과 제목이 조회수에 매우 중요하다고 강조합니다.</p>
+      <ul class="kp"><li>썸네일 업로드에는 전화번호 인증이 필요합니다</li><li>삭제한 영상은 복구가 불가능합니다</li></ul>
+      <div class="howto"><h4>스마트폰으로 유튜브 영상 올리는 법</h4><ol><li><code>유튜브</code> 앱에서 로그인한 뒤 오른쪽 위 프로필에서 <code>내 채널</code>로 들어갑니다</li><li>아래쪽 <code>플러스</code> 버튼을 누르고 <code>동영상 업로드</code>를 선택합니다</li><li>갤러리에서 올릴 영상을 고르고 <code>다음</code>을 누릅니다</li><li>왼쪽 위 산 모양 아이콘으로 준비한 썸네일을 올립니다 (처음이면 전화번호 인증 필요)</li><li><code>제목</code>과 <code>설명 추가</code>를 입력합니다</li><li><code>공개 상태</code>에서 공개·일부 공개·비공개 또는 <code>예약</code>을 고릅니다</li><li><code>댓글</code>을 확인하고 <code>다음</code>을 눌러 시청자층(아동용 여부)을 선택합니다</li><li><code>동영상 업로드</code>를 누르면 완료됩니다</li></ol><ul class="tips"><li>일부 공개는 링크를 아는 사람만 볼 수 있어 수강생 공유 등에 쓸 수 있습니다</li><li>업로드 직후에는 화질이 낮게 보일 수 있습니다</li><li>전화번호 하나로 인증할 수 있는 계정은 1년에 두 개까지입니다</li></ul></div><div class="howto"><h4>스튜디오 앱에서 수정·삭제하는 법</h4><ol><li><code>유튜브 스튜디오</code> 앱에 로그인합니다</li><li>아래쪽 <code>콘텐츠</code>에서 영상을 선택합니다</li><li><code>연필</code> 모양을 눌러 썸네일·제목·설명·공개 설정을 고칩니다</li><li>아래 <code>추가 옵션</code>에서 <code>태그</code>와 <code>카테고리</code>를 설정합니다</li><li><code>저장</code>을 눌러 적용합니다</li><li>삭제하려면 콘텐츠 목록에서 영상 옆 <code>점 3개</code>를 눌러 <code>삭제</code>를 선택합니다</li></ol><ul class="tips"><li>삭제하면 복구할 수 없습니다</li><li>태그는 영상과 관련된 말 다섯 개 정도면 충분합니다</li></ul></div>
+    </details>
+    <div class="cos"><span class="co">YouTube 앱</span><span class="co">YouTube 스튜디오 앱</span></div>
+  </div>
+</article><article class="vrow card" data-ch="@온선" data-cat="create other-ai" data-text="무료로 유튜브 프로필·채널아트 만들고 바꾸기 유튜브 프로필, 채널아트 만드는 방법과 바꾸는 법 (초간단, 무료, 디자인 사이즈와 크기, 넣는법) 미리캔버스로 프로필과 채널아트를 만들어 내 채널에 적용합니다. 무료 디자인 도구 미리캔버스로 유튜브 프로필 이미지와 채널아트를 만드는 과정을 보여 줍니다. 프로필은 800×800 크기로 만들고, 채널아트는 유튜브 템플릿을 골라 글자만 바꿉니다. 완성한 이미지를 png로 내려받아 유튜브 채널 맞춤 설정에서 교체합니다. 휴대폰만으로도 모두 가능하다고 설명합니다. 미리캔버스 youtube 온선 [온라인 선생님] ">
+  <a class="vthumb" href="https://www.youtube.com/watch?v=De8OBWD3iy8" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/De8OBWD3iy8/mqdefault.jpg" alt="" loading="lazy">
+    <span class="dur">11분</span></a>
+  <div class="vbody">
+    <div class="card-head"><span class="tag">입문</span><h3><a href="https://www.youtube.com/watch?v=De8OBWD3iy8" target="_blank" rel="noopener">무료로 유튜브 프로필·채널아트 만들고 바꾸기</a></h3></div>
+    <div class="muted small">온선 [온라인 선생님]  · 2023-06-27 · 문서·슬라이드·디자인 만들기 · 다른 AI 도구</div>
+    <p><b>미리캔버스로 프로필과 채널아트를 만들어 내 채널에 적용합니다.</b></p>
+    <details><summary>요약·따라하기 보기</summary>
+      <p>무료 디자인 도구 미리캔버스로 유튜브 프로필 이미지와 채널아트를 만드는 과정을 보여 줍니다. 프로필은 800×800 크기로 만들고, 채널아트는 유튜브 템플릿을 골라 글자만 바꿉니다. 완성한 이미지를 PNG로 내려받아 유튜브 채널 맞춤 설정에서 교체합니다. 휴대폰만으로도 모두 가능하다고 설명합니다.</p>
+      <ul class="kp"><li>프로필 이미지 크기는 800×800 px입니다</li></ul>
+      <div class="howto"><h4>미리캔버스로 프로필 만드는 법</h4><ol><li>미리캔버스에 가입하고 로그인합니다</li><li><code>플러스</code> 버튼 → <code>직접 입력</code>에서 <code>800</code>×<code>800</code>을 입력합니다</li><li><code>새 디자인 만들기</code>를 누릅니다</li><li><code>배경</code>에서 단색을 고르고, <code>텍스트</code>로 닉네임을, <code>요소</code>로 그림을 추가합니다</li><li>오른쪽 위 <code>다운로드</code>에서 <code>png</code>를 고르고 <code>고해상도 다운로드</code>를 누릅니다</li></ol><ul class="tips"><li>프로필은 동그랗게 잘리므로 중앙에 배치합니다</li><li>왕관 표시가 있는 요소는 유료입니다</li></ul></div><div class="howto"><h4>채널아트 만들고 적용하는 법</h4><ol><li>미리캔버스에서 <code>플러스</code> → <code>유튜브</code> → <code>채널아트</code>를 고릅니다</li><li>마음에 드는 템플릿을 선택해 글자를 내 채널 이름으로 바꿉니다</li><li><code>png</code> 고해상도로 다운로드합니다</li><li>유튜브에서 <code>내 채널</code>로 들어가 <code>연필</code> 모양을 누릅니다</li><li>프로필 사진과 배경 이미지를 각각 바꾸고 <code>저장</code>합니다</li></ol><ul class="tips"><li>채널아트는 TV·PC·휴대폰에서 다르게 보이므로 중요한 내용은 안내선 안에 둡니다</li></ul></div>
+    </details>
+    <div class="cos"><span class="co">미리캔버스</span><span class="co">YouTube</span></div>
+  </div>
+</article><article class="vrow card" data-ch="@온선" data-cat="other-ai" data-text="유튜브 구독 버튼 워터마크 넣는 법 [파일 무료 공유] 유튜브 영상 구독버튼, 워터마크 1분만에 넣는법 [초보 유튜버 / 유튜브 강의] 영상 오른쪽 아래에 구독 버튼 워터마크를 넣는 방법을 알려 줍니다. 유튜브 스튜디오의 브랜딩 설정에서 동영상 워터마크 이미지를 올려 구독 버튼을 영상에 표시합니다. 표시 시간은 전체 동영상, 영상 끝, 직접 지정 중에서 고를 수 있습니다. 1분이면 끝나는 간단한 작업입니다. youtube 스튜디오 온선 [온라인 선생님] ">
+  <a class="vthumb" href="https://www.youtube.com/watch?v=NrTGUpP1y2o" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/NrTGUpP1y2o/mqdefault.jpg" alt="" loading="lazy">
+    <span class="dur">2분</span></a>
+  <div class="vbody">
+    <div class="card-head"><span class="tag">입문</span><h3><a href="https://www.youtube.com/watch?v=NrTGUpP1y2o" target="_blank" rel="noopener">유튜브 구독 버튼 워터마크 넣는 법</a></h3></div>
+    <div class="muted small">온선 [온라인 선생님]  · 2023-06-22 · 다른 AI 도구</div>
+    <p><b>영상 오른쪽 아래에 구독 버튼 워터마크를 넣는 방법을 알려 줍니다.</b></p>
+    <details><summary>요약·따라하기 보기</summary>
+      <p>유튜브 스튜디오의 브랜딩 설정에서 동영상 워터마크 이미지를 올려 구독 버튼을 영상에 표시합니다. 표시 시간은 전체 동영상, 영상 끝, 직접 지정 중에서 고를 수 있습니다. 1분이면 끝나는 간단한 작업입니다.</p>
+      
+      <div class="howto"><h4>구독 버튼 워터마크 적용하는 법</h4><ol><li>내 채널에서 <code>채널 맞춤 설정</code>을 누릅니다</li><li><code>브랜딩</code> 탭을 엽니다</li><li><code>동영상 워터마크</code>의 <code>업로드</code>를 누르고 이미지를 선택합니다</li><li><code>완료</code>를 누릅니다</li><li><code>표시 시간</code>을 정합니다</li><li><code>게시</code>를 눌러 적용합니다</li></ol><ul class="tips"><li>게시를 누르지 않고 나가면 적용되지 않습니다</li><li>영상 시청에 거슬리면 동영상 끝에만 보이게 설정합니다</li></ul></div>
+    </details>
+    <div class="cos"><span class="co">YouTube 스튜디오</span></div>
+  </div>
+</article><article class="vrow card" data-ch="@온선" data-cat="start" data-text="유튜브 채널 만들기와 브랜드 계정 설정 유튜브 채널 만드는 법 + 구글 아이디 만들기 [초보 유튜브 시작하기 / 브랜드계정 / 개인계정 / 유튜브강의] 구글 계정과 브랜드 계정으로 유튜브 채널을 올바르게 시작합니다. 유튜브 채널을 만들려면 먼저 구글 계정이 필요합니다. 처음 만든 채널은 개인 계정이 되며 양도할 수 없으므로, 나중을 생각해 양도가 가능한 브랜드 계정으로 채널을 운영하라고 권합니다. 설정에서 새 채널을 만들어 브랜드 계정을 만들고, 채널 관리자 항목 유무로 계정 종류를 확인합니다. 구글 계정 youtube 온선 [온라인 선생님] ">
+  <a class="vthumb" href="https://www.youtube.com/watch?v=j0OL1brjTK8" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/j0OL1brjTK8/mqdefault.jpg" alt="" loading="lazy">
+    <span class="dur">7분</span></a>
+  <div class="vbody">
+    <div class="card-head"><span class="tag">입문</span><h3><a href="https://www.youtube.com/watch?v=j0OL1brjTK8" target="_blank" rel="noopener">유튜브 채널 만들기와 브랜드 계정 설정</a></h3></div>
+    <div class="muted small">온선 [온라인 선생님]  · 2023-06-18 · Claude 시작하기</div>
+    <p><b>구글 계정과 브랜드 계정으로 유튜브 채널을 올바르게 시작합니다.</b></p>
+    <details><summary>요약·따라하기 보기</summary>
+      <p>유튜브 채널을 만들려면 먼저 구글 계정이 필요합니다. 처음 만든 채널은 개인 계정이 되며 양도할 수 없으므로, 나중을 생각해 양도가 가능한 브랜드 계정으로 채널을 운영하라고 권합니다. 설정에서 새 채널을 만들어 브랜드 계정을 만들고, 채널 관리자 항목 유무로 계정 종류를 확인합니다.</p>
+      <ul class="kp"><li>개인 계정은 하나만, 브랜드 계정은 최대 100개까지 만들 수 있습니다</li><li>브랜드 계정은 다른 사람에게 양도할 수 있고 개인 계정은 양도할 수 없습니다</li></ul>
+      <div class="howto"><h4>브랜드 계정으로 유튜브 채널 만드는 법</h4><ol><li>크롬에서 구글에 로그인하거나 <code>계정 만들기</code>로 구글 계정을 만듭니다</li><li>점 9개 메뉴에서 <code>유튜브</code>로 들어갑니다</li><li>오른쪽 위 프로필에서 <code>채널 만들기</code>로 채널 이름과 핸들을 입력합니다</li><li>다시 프로필에서 <code>설정</code>을 열고 <code>새 채널 만들기</code>를 누릅니다</li><li>채널 이름을 입력해 브랜드 계정 채널을 만듭니다</li><li>프로필의 <code>계정 전환</code>으로 브랜드 계정을 선택해 운영합니다</li></ol><ul class="tips"><li>채널 이름과 핸들은 나중에 바꿀 수 있습니다</li><li>설정에 <code>채널 관리자</code>가 있으면 브랜드 계정, 없으면 개인 계정입니다</li><li>영상 업로드에는 전화번호 인증이 필요합니다</li></ul></div>
+    </details>
+    <div class="cos"><span class="co">구글 계정</span><span class="co">YouTube</span></div>
   </div>
 </article></div>
 </main>
