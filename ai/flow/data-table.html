@@ -21,98 +21,82 @@
 <section class="hero">
   <div class="date"><a href="../index.html">목표별 지도</a> › 표·데이터 정리하기</div>
   <h1>표·데이터 정리하기</h1>
-  <p>자료를 표와 대시보드로 정리하고 시나리오를 비교하며 팀과 함께 관리합니다.</p>
-  <div class="wf-facts"><span><b>결과물</b> 수식과 드롭다운이 들어간 관리표와 팀이 같이 쓰는 트래커.</span><span><b>난이도</b> 입문</span>
-    <span><b>시간</b> 처음 1~2시간</span><span><b>단계</b> 5개</span></div>
-  <div class="cos"><span class="co">Claude 시트</span><span class="co">Claude 화이트보드</span><span class="co">Claude Excel 애드인</span><span class="co">아티팩트</span></div>
+  <p>관리표를 말로 만들고 엑셀 안에서 분석·검증하며 팀과 함께 고칩니다.</p>
+  <div class="wf-facts"><span><b>결과물</b> 수식과 드롭다운이 들어간 관리표와, 근거가 확인된 분석 결과가 남습니다.</span><span><b>난이도</b> 입문</span>
+    <span><b>시간</b> 처음 1~2시간</span><span><b>단계</b> 4개</span></div>
+  <div class="cos"><span class="co">Claude 시트</span><span class="co">Claude in Excel</span><span class="co">Claude 화이트보드</span></div>
 </section>
 <div class="prog"><div class="prog-track"><div id="prog-bar"></div></div><span id="prog-txt" class="muted small"></span>
   <button type="button" id="reset" class="linkish small">처음부터</button></div>
-<p class="muted small hint">카드를 누르면 단계별 세부 방법이 열립니다. 점선 카드는 영상 밖에서 덧붙인 보충 단계입니다. · 2026-12-15 갱신</p>
+<p class="muted small hint">카드를 누르면 단계별 세부 방법이 열립니다. 점선 카드는 영상 밖에서 덧붙인 보충 단계입니다. · 2026-12-16 갱신</p>
 <div class="flow" style="--cols:3"><div class="phase"><div class="phase-h"><span>1</span>구상</div>
   <div class="nodes"><button class="node" type="button" data-id="s1" aria-haspopup="dialog">
   <span class="num">1</span>
-  <span class="nbody"><span class="nt">화이트보드로 계획 펼치기</span><span class="ns">흩어진 아이디어를 한 화면에 놓습니다</span>
-  <span class="ntool">Claude 화이트보드</span></span><span class="check" aria-hidden="true">✓</span></button></div></div><div class="phase"><div class="phase-h"><span>2</span>표 만들기</div>
+  <span class="nbody"><span class="nt">화이트보드로 계획 펼치기</span><span class="ns">흩어진 아이디어를 한눈에 배치</span>
+  <span class="ntool">Claude 화이트보드</span></span><span class="check" aria-hidden="true">✓</span></button></div></div><div class="phase"><div class="phase-h"><span>2</span>작성</div>
   <div class="nodes"><button class="node" type="button" data-id="s2" aria-haspopup="dialog">
   <span class="num">2</span>
-  <span class="nbody"><span class="nt">관리표 만들기</span><span class="ns">수식·드롭다운이 든 시트를 말로 만듭니다</span>
+  <span class="nbody"><span class="nt">시트로 관리표 만들기</span><span class="ns">열·수식·드롭다운을 말로 요청</span>
   <span class="ntool">Claude 시트</span></span><span class="check" aria-hidden="true">✓</span></button><button class="node" type="button" data-id="s3" aria-haspopup="dialog">
   <span class="num">3</span>
-  <span class="nbody"><span class="nt">시나리오 탭으로 비교하기</span><span class="ns">예산 삭감 같은 가정을 수식으로 연결합니다</span>
-  <span class="ntool">Claude 시트</span></span><span class="check" aria-hidden="true">✓</span></button></div></div><div class="phase"><div class="phase-h"><span>3</span>공유</div>
+  <span class="nbody"><span class="nt">엑셀 안에서 분석·검증</span><span class="ns">사이드바로 분석하고 근거 셀 확인</span>
+  <span class="ntool">Claude in Excel</span></span><span class="check" aria-hidden="true">✓</span></button></div></div><div class="phase"><div class="phase-h"><span>3</span>공유</div>
   <div class="nodes"><button class="node" type="button" data-id="s4" aria-haspopup="dialog">
   <span class="num">4</span>
-  <span class="nbody"><span class="nt">엑셀 안에서 분석하기</span><span class="ns">Excel 사이드바로 피벗·근거 확인</span>
-  <span class="ntool">Excel</span></span><span class="check" aria-hidden="true">✓</span></button><button class="node" type="button" data-id="s5" aria-haspopup="dialog">
-  <span class="num">5</span>
-  <span class="nbody"><span class="nt">팀 트래커로 공유하기</span><span class="ns">체크박스 트래커를 팀과 함께 씁니다</span>
-  <span class="ntool">아티팩트</span></span><span class="check" aria-hidden="true">✓</span></button></div></div></div>
+  <span class="nbody"><span class="nt">팀과 함께 고치기</span><span class="ns">권한 정하고 댓글로 수정 요청</span>
+  <span class="ntool">Claude</span></span><span class="check" aria-hidden="true">✓</span></button></div></div></div>
 <dialog class="drawer" id="d-s1" aria-labelledby="t-s1">
-  <div class="dr-head"><span class="muted small">1 / 5 · 구상</span>
+  <div class="dr-head"><span class="muted small">1 / 4 · 구상</span>
     <button type="button" class="x" data-close aria-label="닫기">✕</button></div>
   <h2 id="t-s1">화이트보드로 계획 펼치기</h2>
   <div class="cos"><span class="co strong">Claude 화이트보드</span></div>
-  <p>표를 만들기 전에 항목과 담당자, 일정을 시각적으로 펼쳐 보면 어떤 열이 필요한지 정리됩니다.</p>
-  <h3>따라 하기</h3><ol class="steps"><li><code>Artifacts</code>로 이동해 <code>Whiteboard</code>를 클릭합니다.</li><li><code>Ask Claude</code>를 눌러 만들고 싶은 내용을 설명합니다.</li><li>배치된 화이트보드를 확인합니다.</li><li>스타일 변경이나 항목 추가를 요청합니다.</li></ol>
+  <p>표를 만들기 전에 필요한 항목과 흐름을 시각적으로 정리합니다.</p>
+  <h3>따라 하기</h3><ol class="steps"><li><code>Artifacts</code>로 이동해 <code>Whiteboard</code>를 클릭합니다.</li><li><code>Ask Claude</code>로 정리할 내용을 설명합니다.</li><li>배치된 보드를 확인하고 수정을 요청합니다.</li></ol>
   <div class="example"><div class="muted small">예시 프롬프트</div><pre>다음 달 사내 워크숍 준비 계획을 화이트보드로 정리해 줘. 준비 단계별로 담당자와 일정이 보이게 배치해 줘.</pre><button class="copy" type="button">복사</button></div>
-  <ul class="tips"><li>시트·화이트보드·데이터는 모든 유료 플랜에서 쓸 수 있습니다(베타 포함).</li></ul>
+  <ul class="tips"><li>시트·화이트보드는 모든 유료 플랜에서 쓸 수 있습니다.</li></ul>
   <h3>자세한 기능 가이드</h3><div class="refs"><a class="refl" href="../guide/create.html#g4">문서·슬라이드·디자인 만들기 › 화이트보드로 계획 펼쳐 보기</a></div>
   <h3>참고 영상</h3><div class="vchips one"><a class="vchip" href="https://www.youtube.com/watch?v=SDipcfxxa8s" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/SDipcfxxa8s/mqdefault.jpg" alt="" loading="lazy"><span><b>클로드의 새 화이트보드·시트·데이터 기능 정리</b><span class="muted">The AI Advantage · 2026-11-13</span></span></a><a class="vchip" href="https://www.youtube.com/watch?v=RJEju4PEG9A" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/RJEju4PEG9A/mqdefault.jpg" alt="" loading="lazy"><span><b>클로드 오피스 10분 총정리: 시트·화이트보드·문서·슬라이드</b><span class="muted">이동훈의 루트AI · 2026-11-27</span></span></a></div>
   <label class="donel"><input type="checkbox" class="donebox" data-id="s1"> 이 단계 완료</label>
-  <div class="dr-nav"><span></span><button type="button" class="nav-b next" data-go="s2">관리표 만들기 →</button></div>
+  <div class="dr-nav"><span></span><button type="button" class="nav-b next" data-go="s2">시트로 관리표 만들기 →</button></div>
 </dialog><dialog class="drawer" id="d-s2" aria-labelledby="t-s2">
-  <div class="dr-head"><span class="muted small">2 / 5 · 표 만들기</span>
+  <div class="dr-head"><span class="muted small">2 / 4 · 작성</span>
     <button type="button" class="x" data-close aria-label="닫기">✕</button></div>
-  <h2 id="t-s2">관리표 만들기</h2>
+  <h2 id="t-s2">시트로 관리표 만들기</h2>
   <div class="cos"><span class="co strong">Claude 시트</span></div>
-  <p>열마다 필요한 데이터와 수식을 말로 적으면 탭·수식·서식·드롭다운이 든 표가 만들어지고 Claude가 고친 부분을 표시해 줍니다.</p>
-  <h3>따라 하기</h3><ol class="steps"><li>클로드 데스크탑을 엽니다.</li><li>관리표를 시트로 만들어 달라고 요청하고 열 구성과 수식을 함께 적습니다.</li><li>드롭다운과 수식이 만들어졌는지 확인합니다.</li><li><code>채널별 합계 탭을 하나 더 만들어 줘</code>처럼 탭을 추가 요청합니다.</li></ol>
+  <p>탭·수식·서식·드롭다운이 든 표를 말로 만듭니다. Claude가 고친 부분이 표시됩니다.</p>
+  <h3>따라 하기</h3><ol class="steps"><li>표의 용도와 열, 수식을 함께 적어 요청합니다.</li><li>표·드롭다운·수식이 만들어졌는지 확인합니다.</li><li><code>채널별 합계 탭을 하나 더 만들어 줘</code>처럼 탭을 추가합니다.</li><li>시나리오 탭을 만들고 원래 탭과 수식으로 연결해 달라고 요청합니다.</li></ol>
   <div class="example"><div class="muted small">예시 프롬프트</div><pre>12월 신제품 출시 캠페인 관리표를 시트로 만들어 줘. 열은 채널·담당자·예산·집행액·집행률·진행 상황으로 하고, 집행률은 수식으로, 진행 상황은 드롭다운으로 넣어 줘.</pre><button class="copy" type="button">복사</button></div>
-  <ul class="tips"><li>시트에는 피벗 테이블과 매크로가 없습니다. 초안을 빠르게 만드는 도구로 쓰세요.</li></ul>
+  <ul class="tips"><li>시트에는 피벗 테이블과 매크로가 없습니다. 복잡한 기능은 엑셀·CSV로 내보내 마무리하세요.</li></ul>
   <h3>자세한 기능 가이드</h3><div class="refs"><a class="refl" href="../guide/create.html#g3">문서·슬라이드·디자인 만들기 › Claude 시트로 관리표 만들기</a></div>
   <h3>참고 영상</h3><div class="vchips one"><a class="vchip" href="https://www.youtube.com/watch?v=RJEju4PEG9A" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/RJEju4PEG9A/mqdefault.jpg" alt="" loading="lazy"><span><b>클로드 오피스 10분 총정리: 시트·화이트보드·문서·슬라이드</b><span class="muted">이동훈의 루트AI · 2026-11-27</span></span></a><a class="vchip" href="https://www.youtube.com/watch?v=SDipcfxxa8s" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/SDipcfxxa8s/mqdefault.jpg" alt="" loading="lazy"><span><b>클로드의 새 화이트보드·시트·데이터 기능 정리</b><span class="muted">The AI Advantage · 2026-11-13</span></span></a></div>
   <label class="donel"><input type="checkbox" class="donebox" data-id="s2"> 이 단계 완료</label>
-  <div class="dr-nav"><button type="button" class="nav-b" data-go="s1">← 화이트보드로 계획 펼치기</button><button type="button" class="nav-b next" data-go="s3">시나리오 탭으로 비교하기 →</button></div>
+  <div class="dr-nav"><button type="button" class="nav-b" data-go="s1">← 화이트보드로 계획 펼치기</button><button type="button" class="nav-b next" data-go="s3">엑셀 안에서 분석·검증 →</button></div>
 </dialog><dialog class="drawer" id="d-s3" aria-labelledby="t-s3">
-  <div class="dr-head"><span class="muted small">3 / 5 · 표 만들기</span>
+  <div class="dr-head"><span class="muted small">3 / 4 · 작성</span>
     <button type="button" class="x" data-close aria-label="닫기">✕</button></div>
-  <h2 id="t-s3">시나리오 탭으로 비교하기</h2>
-  <div class="cos"><span class="co strong">Claude 시트</span></div>
-  <p>원래 탭과 수식으로 연결된 시나리오 탭을 두면 가정을 바꿀 때 결과가 함께 바뀌어 비교가 쉽습니다.</p>
-  <h3>따라 하기</h3><ol class="steps"><li>예산이 10% 깎이면 어떻게 되는지 시나리오 탭을 요청하고 원래 탭과 수식으로 연결해 달라고 적습니다.</li><li>드롭다운으로 기본안·삭감안을 고르면 집행률과 남은 금액이 바뀌는 요약 탭을 요청합니다.</li><li>예산 초과 채널에 <code>초과</code>가 표시되는지 확인합니다.</li><li>삭감률을 바꿔 결과가 함께 바뀌는지 시험합니다.</li></ol>
-  <div class="example"><div class="muted small">예시 프롬프트</div><pre>예산이 10% 깎이는 시나리오 탭을 만들고 원래 탭과 수식으로 연결해 줘. 드롭다운으로 기본안과 10% 삭감안을 고르면 채널별 집행률과 남은 금액이 바뀌게 하고, 예산을 넘는 채널에는 &#x27;초과&#x27;를 표시해 줘.</pre><button class="copy" type="button">복사</button></div>
-  <ul class="tips"><li>복잡한 기능이 필요하면 엑셀이나 CSV로 내보내 마무리합니다.</li></ul>
-  <h3>자세한 기능 가이드</h3><div class="refs"><a class="refl" href="../guide/create.html#g3">문서·슬라이드·디자인 만들기 › Claude 시트로 관리표 만들기</a></div>
-  <h3>참고 영상</h3><div class="vchips one"><a class="vchip" href="https://www.youtube.com/watch?v=RJEju4PEG9A" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/RJEju4PEG9A/mqdefault.jpg" alt="" loading="lazy"><span><b>클로드 오피스 10분 총정리: 시트·화이트보드·문서·슬라이드</b><span class="muted">이동훈의 루트AI · 2026-11-27</span></span></a></div>
-  <label class="donel"><input type="checkbox" class="donebox" data-id="s3"> 이 단계 완료</label>
-  <div class="dr-nav"><button type="button" class="nav-b" data-go="s2">← 관리표 만들기</button><button type="button" class="nav-b next" data-go="s4">엑셀 안에서 분석하기 →</button></div>
-</dialog><dialog class="drawer" id="d-s4" aria-labelledby="t-s4">
-  <div class="dr-head"><span class="muted small">4 / 5 · 공유</span>
-    <button type="button" class="x" data-close aria-label="닫기">✕</button></div>
-  <h2 id="t-s4">엑셀 안에서 분석하기</h2>
-  <div class="cos"><span class="co strong">Excel</span></div>
-  <p>이미 엑셀 파일이 있다면 사이드바의 Claude로 질문하고 응답의 인용 상자로 근거 셀을 확인할 수 있습니다.</p>
-  <h3>따라 하기</h3><ol class="steps"><li>Mac <code>Control + Option + C</code>, Windows <code>Control + Alt + C</code>로 사이드바를 엽니다.</li><li>목표를 구체적으로 질문합니다.</li><li>응답의 인용 상자를 눌러 근거 셀로 이동해 검증합니다.</li><li>피벗 테이블이나 차트가 필요하면 요청합니다.</li></ol>
+  <h2 id="t-s3">엑셀 안에서 분석·검증</h2>
+  <div class="cos"><span class="co strong">Claude in Excel</span></div>
+  <p>엑셀 사이드바에서 분석을 요청하고, 응답의 근거 셀로 이동해 직접 검증합니다.</p>
+  <h3>따라 하기</h3><ol class="steps"><li>Mac <code>Control + Option + C</code>, Windows <code>Control + Alt + C</code>로 사이드바를 엽니다.</li><li>목표를 구체적으로 질문합니다.</li><li>응답의 인용 상자를 눌러 근거 셀로 이동해 검증합니다.</li><li>피벗 테이블과 차트를 요청합니다.</li></ol>
   <div class="example"><div class="muted small">예시 프롬프트</div><pre>Create a pivot table showing total revenue by region and product.</pre><button class="copy" type="button">복사</button></div>
-  <ul class="tips"><li>Excel 기능은 유료 플랜에서 쓸 수 있고 리서치 프리뷰 베타입니다.</li><li>민감한 데이터는 조직 정책을 따릅니다.</li></ul>
+  <ul class="tips"><li>Excel 기능은 리서치 프리뷰 베타이며 유료 플랜에서 쓸 수 있습니다.</li><li>민감한 데이터는 조직 정책을 따르세요.</li></ul>
   <h3>자세한 기능 가이드</h3><div class="refs"><a class="refl" href="../guide/create.html#g9">문서·슬라이드·디자인 만들기 › Word·PowerPoint·Excel 안에서 Claude 쓰기</a></div>
-  <h3>참고 영상</h3><div class="vchips one"><a class="vchip" href="https://www.youtube.com/watch?v=54BdUqMQUMI" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/54BdUqMQUMI/mqdefault.jpg" alt="" loading="lazy"><span><b>Excel에서 Claude 시작하기</b><span class="muted">Claude (공식) · 2026-01-30</span></span></a><a class="vchip" href="https://www.youtube.com/watch?v=gRLMG5YNNTo" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/gRLMG5YNNTo/mqdefault.jpg" alt="" loading="lazy"><span><b>PowerPoint에서 Claude로 자료 연동·분석하기</b><span class="muted">Claude (공식) · 2026-04-16</span></span></a></div>
-  <label class="donel"><input type="checkbox" class="donebox" data-id="s4"> 이 단계 완료</label>
-  <div class="dr-nav"><button type="button" class="nav-b" data-go="s3">← 시나리오 탭으로 비교하기</button><button type="button" class="nav-b next" data-go="s5">팀 트래커로 공유하기 →</button></div>
-</dialog><dialog class="drawer" id="d-s5" aria-labelledby="t-s5">
-  <div class="dr-head"><span class="muted small">5 / 5 · 공유</span>
+  <h3>참고 영상</h3><div class="vchips one"><a class="vchip" href="https://www.youtube.com/watch?v=54BdUqMQUMI" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/54BdUqMQUMI/mqdefault.jpg" alt="" loading="lazy"><span><b>Excel에서 Claude 시작하기</b><span class="muted">Claude (공식) · 2026-01-30</span></span></a><a class="vchip" href="https://www.youtube.com/watch?v=cIctgHKEeMA" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/cIctgHKEeMA/mqdefault.jpg" alt="" loading="lazy"><span><b>Excel과 PowerPoint를 하나의 대화로 잇는 Claude</b><span class="muted">Claude (공식) · 2026-03-12</span></span></a></div>
+  <label class="donel"><input type="checkbox" class="donebox" data-id="s3"> 이 단계 완료</label>
+  <div class="dr-nav"><button type="button" class="nav-b" data-go="s2">← 시트로 관리표 만들기</button><button type="button" class="nav-b next" data-go="s4">팀과 함께 고치기 →</button></div>
+</dialog><dialog class="drawer" id="d-s4" aria-labelledby="t-s4">
+  <div class="dr-head"><span class="muted small">4 / 4 · 공유</span>
     <button type="button" class="x" data-close aria-label="닫기">✕</button></div>
-  <h2 id="t-s5">팀 트래커로 공유하기</h2>
-  <div class="cos"><span class="co strong">아티팩트</span></div>
-  <p>우선순위별 체크박스가 있는 트래커를 만들고 팀원별 권한을 정해 함께 편집합니다.</p>
-  <h3>따라 하기</h3><ol class="steps"><li>문서를 바탕으로 우선순위별 체크박스 트래커를 요청합니다.</li><li>팀원을 추가하고 보기·댓글·수정 권한을 고릅니다.</li><li>입력·체크만 필요한 사람은 <code>contributor</code>로 지정합니다.</li><li>댓글이 달리면 Claude에게 업데이트를 요청합니다.</li></ol>
+  <h2 id="t-s4">팀과 함께 고치기</h2>
+  <div class="cos"><span class="co strong">Claude</span></div>
+  <p>팀원마다 보기·댓글·수정 권한을 정하고, 댓글이 달리면 Claude에게 수정을 시킵니다.</p>
+  <h3>따라 하기</h3><ol class="steps"><li>팀원을 추가하고 접근 수준을 고릅니다.</li><li>체크리스트가 필요하면 우선순위별 트래커를 요청합니다.</li><li>입력·체크만 필요한 사람은 <code>contributor</code>로 지정합니다.</li><li>댓글이 달리면 Claude에게 업데이트를 요청합니다.</li></ol>
   <div class="example"><div class="muted small">예시 프롬프트</div><pre>이 문서를 바탕으로 우선순위별 체크박스가 있는 트래커를 만들어 줘. 체크 표시가 저장되어 모두에게 같은 목록이 보이게 해 줘.</pre><button class="copy" type="button">복사</button></div>
-  <ul class="tips"><li>추가한 사람은 기본적으로 댓글 작성자가 됩니다.</li><li>스타일 수정을 요청해도 실제 내용과 상태는 유지됩니다.</li></ul>
+  <ul class="tips"><li>스타일을 바꿔도 내용과 상태는 유지됩니다.</li></ul>
   <h3>자세한 기능 가이드</h3><div class="refs"><a class="refl" href="../guide/create.html#g6">문서·슬라이드·디자인 만들기 › 아티팩트를 팀과 공유해 함께 편집하기</a></div>
   <h3>참고 영상</h3><div class="vchips one"><a class="vchip" href="https://www.youtube.com/watch?v=kJA3fQnntpY" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/kJA3fQnntpY/mqdefault.jpg" alt="" loading="lazy"><span><b>Claude에서 아티팩트 함께 작업하기</b><span class="muted">Claude (공식) · 2026-11-04</span></span></a></div>
-  <label class="donel"><input type="checkbox" class="donebox" data-id="s5"> 이 단계 완료</label>
-  <div class="dr-nav"><button type="button" class="nav-b" data-go="s4">← 엑셀 안에서 분석하기</button><span></span></div>
+  <label class="donel"><input type="checkbox" class="donebox" data-id="s4"> 이 단계 완료</label>
+  <div class="dr-nav"><button type="button" class="nav-b" data-go="s3">← 엑셀 안에서 분석·검증</button><span></span></div>
 </dialog>
 </main>
 <footer class="foot">
