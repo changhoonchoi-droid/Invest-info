@@ -21,131 +21,130 @@
 <section class="hero">
   <div class="date"><a href="../index.html">목표별 지도</a> › AI 영상 만들기</div>
   <h1>AI 영상 만들기</h1>
-  <p>기획부터 이미지, 영상, 목소리까지 AI 도구를 이어 짧은 광고·드라마 영상을 만듭니다.</p>
-  <div class="wf-facts"><span><b>결과물</b> 인물이 일관된 짧은 AI 영상 한 편</span><span><b>난이도</b> 고급</span>
-    <span><b>시간</b> 처음 3~4시간 (생성 크레딧 필요)</span><span><b>단계</b> 7개</span></div>
-  <div class="cos"><span class="co">Claude</span><span class="co">Higgsfield</span><span class="co">Seedance 2.5</span><span class="co">ElevenLabs</span><span class="co">Artlist</span></div>
+  <p>대본과 캐릭터를 정하고 이미지 생성부터 영상, 목소리까지 AI로 짧은 영상을 만드는 흐름입니다.</p>
+  <div class="wf-facts"><span><b>결과물</b> 같은 인물이 이어지는 AI 영상 한 편과 썸네일 기획안이 손에 남습니다.</span><span><b>난이도</b> 중급</span>
+    <span><b>시간</b> 처음 3~4시간</span><span><b>단계</b> 7개</span></div>
+  <div class="cos"><span class="co">Claude</span><span class="co">힉스필드</span><span class="co">Seedance</span><span class="co">Newtake</span><span class="co">Artlist</span></div>
 </section>
 <div class="prog"><div class="prog-track"><div id="prog-bar"></div></div><span id="prog-txt" class="muted small"></span>
   <button type="button" id="reset" class="linkish small">처음부터</button></div>
-<p class="muted small hint">카드를 누르면 단계별 세부 방법이 열립니다. 점선 카드는 영상 밖에서 덧붙인 보충 단계입니다. · 2026-12-21 갱신</p>
-<div class="flow" style="--cols:4"><div class="phase"><div class="phase-h"><span>1</span>기획</div>
+<p class="muted small hint">카드를 누르면 단계별 세부 방법이 열립니다. 점선 카드는 영상 밖에서 덧붙인 보충 단계입니다. · 2026-12-23 갱신</p>
+<div class="flow" style="--cols:3"><div class="phase"><div class="phase-h"><span>1</span>기획</div>
   <div class="nodes"><button class="node" type="button" data-id="s1" aria-haspopup="dialog">
   <span class="num">1</span>
-  <span class="nbody"><span class="nt">생성 서비스를 Claude에 연결</span><span class="ns">MCP 링크로 기획과 생성을 한곳에서</span>
-  <span class="ntool">Claude 앱</span></span><span class="check" aria-hidden="true">✓</span></button><button class="node" type="button" data-id="s2" aria-haspopup="dialog">
+  <span class="nbody"><span class="nt">주제와 대본 구조 잡기</span><span class="ns">인트로·본문·아웃트로로 나눠 씁니다</span>
+  <span class="ntool">Claude 앱</span></span><span class="check" aria-hidden="true">✓</span></button></div></div><div class="phase"><div class="phase-h"><span>2</span>제작</div>
+  <div class="nodes"><button class="node" type="button" data-id="s2" aria-haspopup="dialog">
   <span class="num">2</span>
-  <span class="nbody"><span class="nt">대본을 컷 표로 쓰기</span><span class="ns">한 줄이 한 컷인 표를 만듭니다</span>
-  <span class="ntool">Claude 앱</span></span><span class="check" aria-hidden="true">✓</span></button></div></div><div class="phase"><div class="phase-h"><span>2</span>이미지</div>
-  <div class="nodes"><button class="node" type="button" data-id="s3" aria-haspopup="dialog">
+  <span class="nbody"><span class="nt">Claude에 영상 서비스 연결</span><span class="ns">채팅 한 곳에서 기획과 생성을 이어 갑니다</span>
+  <span class="ntool">Claude 앱</span></span><span class="check" aria-hidden="true">✓</span></button><button class="node" type="button" data-id="s3" aria-haspopup="dialog">
   <span class="num">3</span>
-  <span class="nbody"><span class="nt">인물 이미지·캐릭터 시트</span><span class="ns">기준 이미지를 먼저 확정합니다</span>
-  <span class="ntool">Higgsfield</span></span><span class="check" aria-hidden="true">✓</span></button><button class="node" type="button" data-id="s4" aria-haspopup="dialog">
+  <span class="nbody"><span class="nt">캐릭터 이미지·시트 만들기</span><span class="ns">장면마다 인물이 바뀌지 않게 기준 만들기</span>
+  <span class="ntool">힉스필드</span></span><span class="check" aria-hidden="true">✓</span></button><button class="node" type="button" data-id="s4" aria-haspopup="dialog">
   <span class="num">4</span>
-  <span class="nbody"><span class="nt">이미지로 구도 먼저 정하기</span><span class="ns">영상 크레딧 낭비를 줄입니다</span>
-  <span class="ntool">Higgsfield</span></span><span class="check" aria-hidden="true">✓</span></button></div></div><div class="phase"><div class="phase-h"><span>3</span>영상</div>
-  <div class="nodes"><button class="node" type="button" data-id="s5" aria-haspopup="dialog">
+  <span class="nbody"><span class="nt">장면별 영상 만들기</span><span class="ns">시트를 레퍼런스로 넣고 영상을 생성</span>
+  <span class="ntool">힉스필드</span></span><span class="check" aria-hidden="true">✓</span></button><button class="node" type="button" data-id="s5" aria-haspopup="dialog">
   <span class="num">5</span>
-  <span class="nbody"><span class="nt">영상 클립 생성하기</span><span class="ns">레퍼런스 이미지로 30초 영상</span>
-  <span class="ntool">Seedance 2.5</span></span><span class="check" aria-hidden="true">✓</span></button><button class="node" type="button" data-id="s6" aria-haspopup="dialog">
+  <span class="nbody"><span class="nt">마음에 안 드는 구간만 고치기</span><span class="ns">전체를 다시 만들지 않고 일부만 교체</span>
+  <span class="ntool">Newtake</span></span><span class="check" aria-hidden="true">✓</span></button></div></div><div class="phase"><div class="phase-h"><span>3</span>마무리</div>
+  <div class="nodes"><button class="node" type="button" data-id="s6" aria-haspopup="dialog">
   <span class="num">6</span>
-  <span class="nbody"><span class="nt">AI 목소리 입히기</span><span class="ns">감정 태그로 연기를 조절합니다</span>
-  <span class="ntool">ElevenLabs</span></span><span class="check" aria-hidden="true">✓</span></button></div></div><div class="phase"><div class="phase-h"><span>4</span>다듬기</div>
-  <div class="nodes"><button class="node" type="button" data-id="s7" aria-haspopup="dialog">
+  <span class="nbody"><span class="nt">목소리·말하는 아바타 입히기</span><span class="ns">음성 파일로 말하는 영상을 만듭니다</span>
+  <span class="ntool">Artlist</span></span><span class="check" aria-hidden="true">✓</span></button><button class="node" type="button" data-id="s7" aria-haspopup="dialog">
   <span class="num">7</span>
-  <span class="nbody"><span class="nt">일부 구간만 다시 만들기</span><span class="ns">소품·모델만 구간별로 교체</span>
-  <span class="ntool">Newtake</span></span><span class="check" aria-hidden="true">✓</span></button></div></div></div>
+  <span class="nbody"><span class="nt">썸네일 기획하고 올리기</span><span class="ns">썸네일을 정하고 영상을 업로드</span>
+  <span class="ntool">유튜브</span></span><span class="check" aria-hidden="true">✓</span></button></div></div></div>
 <dialog class="drawer" id="d-s1" aria-labelledby="t-s1">
   <div class="dr-head"><span class="muted small">1 / 7 · 기획</span>
     <button type="button" class="x" data-close aria-label="닫기">✕</button></div>
-  <h2 id="t-s1">생성 서비스를 Claude에 연결</h2>
+  <h2 id="t-s1">주제와 대본 구조 잡기</h2>
   <div class="cos"><span class="co strong">Claude 앱</span></div>
-  <p>이미지·영상 생성 서비스의 MCP 링크를 커스텀 커넥터로 붙이면 기획은 Claude가, 생성은 해당 서비스의 크레딧으로 처리됩니다.</p>
-  <h3>따라 하기</h3><ol class="steps"><li>연결할 서비스 사이트의 <code>MCP</code> 메뉴에서 <code>Claude</code>를 선택해 링크를 복사합니다.</li><li>Claude <code>설정</code>의 <code>커넥터</code>에서 <code>추가</code> → <code>커스텀 커넥터 추가</code>를 누릅니다.</li><li>이름과 <code>MCP 서버 URL</code>을 입력하고 <code>계속</code>을 누릅니다.</li><li>서비스 계정으로 로그인해 승인합니다.</li><li>&#x27;크레딧 잔액과 요금제를 확인해 줘&#x27;라고 요청해 연결을 확인합니다.</li></ol>
-  <div class="example"><div class="muted small">예시 프롬프트</div><pre>힉스필드 MCP로 크레딧 잔액과 요금제를 확인해 줘.</pre><button class="copy" type="button">복사</button></div>
-  <ul class="tips"><li>Claude 계정과 서비스 계정이 각각 필요합니다.</li><li>공식 MCP만 쓰고 비공식 MCP는 피하세요.</li><li>생성 비용은 서비스 크레딧으로 나가므로 단계를 나눠 승인하며 진행하세요.</li></ul>
-  <h3>자세한 기능 가이드</h3><div class="refs"><a class="refl" href="../guide/connect.html#g3">MCP·커넥터 연결 › 커스텀 커넥터로 외부 서비스 MCP 연결하기</a></div>
-  <h3>참고 영상</h3><div class="vchips one"><a class="vchip" href="https://www.youtube.com/watch?v=GOb50YjFmSo" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/GOb50YjFmSo/mqdefault.jpg" alt="" loading="lazy"><span><b>클로드와 힉스필드로 쇼핑 브랜드·쇼츠·랜딩 만들기</b><span class="muted">온선 [온라인 선생님]  · 2026-11-16</span></span></a><a class="vchip" href="https://www.youtube.com/watch?v=HTZ9mxo8DRg" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/HTZ9mxo8DRg/mqdefault.jpg" alt="" loading="lazy"><span><b>힉스필드와 클로드 연결로 영상·광고 자동화</b><span class="muted">신영선의 AI탐구 · 2026-11-12</span></span></a><a class="vchip" href="https://www.youtube.com/watch?v=zmyZqqiIDxU" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/zmyZqqiIDxU/mqdefault.jpg" alt="" loading="lazy"><span><b>클로드와 힉스필드 MCP로 AI 드라마 만들기</b><span class="muted">신영선의 AI탐구 · 2026-11-10</span></span></a><a class="vchip" href="https://www.youtube.com/watch?v=_ujUjF3253I" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/_ujUjF3253I/mqdefault.jpg" alt="" loading="lazy"><span><b>Claude에 Artlist MCP 연결해 상세페이지 만들기</b><span class="muted">온선 [온라인 선생님]  · 2026-10-19</span></span></a></div>
-  <label class="donel"><input type="checkbox" class="donebox" data-id="s1"> 이 단계 완료</label>
-  <div class="dr-nav"><span></span><button type="button" class="nav-b next" data-go="s2">대본을 컷 표로 쓰기 →</button></div>
-</dialog><dialog class="drawer" id="d-s2" aria-labelledby="t-s2">
-  <div class="dr-head"><span class="muted small">2 / 7 · 기획</span>
-    <button type="button" class="x" data-close aria-label="닫기">✕</button></div>
-  <h2 id="t-s2">대본을 컷 표로 쓰기</h2>
-  <div class="cos"><span class="co strong">Claude 앱</span></div>
-  <p>영상 모델은 앞 컷을 기억하지 못하므로, 대본을 컷 단위 표로 먼저 정리합니다. 작업 폴더를 만들고 단계마다 결과 파일을 남기세요.</p>
-  <h3>따라 하기</h3><ol class="steps"><li>작업 폴더를 만들고 단계가 끝날 때마다 결과 파일을 남깁니다.</li><li>대본을 표 하나로 씁니다. 한 줄이 한 컷입니다.</li><li>칸은 컷 번호, 샷 크기, 인물, 대사, 길이로 정합니다.</li></ol>
+  <p>대본은 인트로, 본문, 아웃트로 세 부분으로 나누면 빠르게 쓸 수 있습니다. 계속 만들 수 있는 주제를 고르고 Claude와 구조에 맞춰 초안을 씁니다.</p>
+  <h3>따라 하기</h3><ol class="steps"><li>계속 만들 수 있는 주제를 하나 정합니다.</li><li>Claude에 주제와 대상을 말하고 세 부분 구조의 초안을 요청합니다.</li><li>잘 된 영상을 참고해 내 영상의 차별점을 적습니다.</li><li>분량을 장면 단위로 나눕니다.</li></ol>
+  <div class="example"><div class="muted small">예시 프롬프트</div><pre>주제는 직장인 점심시간 10분 AI 활용법이야. 시청자는 AI를 처음 쓰는 직장인이고, 인트로·본문·아웃트로 세 부분으로 1분 분량 대본 초안을 써 줘.</pre><button class="copy" type="button">복사</button></div>
+  <ul class="tips"><li>처음부터 완벽한 대본보다 장면별로 나눠 두는 것이 이후 제작에 편합니다.</li></ul>
   
-  <ul class="tips"><li>인물 묘사 문장은 모든 프롬프트에 한 글자도 바꾸지 않고 붙입니다.</li></ul>
-  <h3>자세한 기능 가이드</h3><div class="refs"><a class="refl" href="../guide/other-ai.html#g14">다른 AI 도구 › AI 숏드라마 1화 만들기</a></div>
-  <h3>참고 영상</h3><div class="vchips one"><a class="vchip" href="https://www.youtube.com/watch?v=V8pYaWVwmo0" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/V8pYaWVwmo0/mqdefault.jpg" alt="" loading="lazy"><span><b>AI로 로맨스 판타지 숏드라마 만드는 6단계</b><span class="muted">커리어해커 알렉스 · 2026-10-24</span></span></a></div>
-  <label class="donel"><input type="checkbox" class="donebox" data-id="s2"> 이 단계 완료</label>
-  <div class="dr-nav"><button type="button" class="nav-b" data-go="s1">← 생성 서비스를 Claude에 연결</button><button type="button" class="nav-b next" data-go="s3">인물 이미지·캐릭터 시트 →</button></div>
-</dialog><dialog class="drawer" id="d-s3" aria-labelledby="t-s3">
-  <div class="dr-head"><span class="muted small">3 / 7 · 이미지</span>
+  <h3>참고 영상</h3><div class="vchips one"><a class="vchip" href="https://www.youtube.com/watch?v=73b0qov06l4" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/73b0qov06l4/mqdefault.jpg" alt="" loading="lazy"><span><b>유튜브 대본, 인트로·본문·아웃트로로 쉽게 쓰기</b><span class="muted">온선 [온라인 선생님]  · 2023-11-09</span></span></a><a class="vchip" href="https://www.youtube.com/watch?v=9JYdC19rXNc" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/9JYdC19rXNc/mqdefault.jpg" alt="" loading="lazy"><span><b>구독자 0명에서 시작하는 유튜브 주제 선정법</b><span class="muted">온선 [온라인 선생님]  · 2023-08-17</span></span></a></div>
+  <label class="donel"><input type="checkbox" class="donebox" data-id="s1"> 이 단계 완료</label>
+  <div class="dr-nav"><span></span><button type="button" class="nav-b next" data-go="s2">Claude에 영상 서비스 연결 →</button></div>
+</dialog><dialog class="drawer" id="d-s2" aria-labelledby="t-s2">
+  <div class="dr-head"><span class="muted small">2 / 7 · 제작</span>
     <button type="button" class="x" data-close aria-label="닫기">✕</button></div>
-  <h2 id="t-s3">인물 이미지·캐릭터 시트</h2>
-  <div class="cos"><span class="co strong">Higgsfield</span></div>
-  <p>영상에서 얼굴과 옷이 바뀌지 않게 하려면 기준 이미지와 캐릭터 시트를 먼저 만들어 둡니다. 영상에 쓸 인물은 전신으로 만드세요.</p>
-  <h3>따라 하기</h3><ol class="steps"><li>힉스필드에 로그인하고 상단에서 <code>이미지</code>를 선택합니다.</li><li>모델의 외모·의상·분위기를 구체적으로 적고 전신 사진을 요청합니다.</li><li>모델을 <code>GPT Image 2.5</code>로 고르고 비율·품질·해상도를 정한 뒤 <code>생성하기</code>를 누릅니다.</li><li>캐릭터 시트를 요청하며 얼굴·헤어스타일·의상·신체 비율을 동일하게 유지하라고 덧붙입니다.</li><li><code>+</code>로 앞서 만든 이미지를 레퍼런스로 첨부하고 <code>생성하기</code>를 누릅니다.</li></ol>
-  <div class="example"><div class="muted small">예시 프롬프트</div><pre>첨부된 이미지를 기준으로 동일한 인물의 캐릭터 시트를 만들어 줘. 얼굴, 헤어스타일, 의상, 신체 비율을 동일하게 유지해 줘.</pre><button class="copy" type="button">복사</button></div>
-  <ul class="tips"><li>해상도·장수·품질을 올리면 크레딧이 더 듭니다.</li></ul>
-  <h3>자세한 기능 가이드</h3><div class="refs"><a class="refl" href="../guide/other-ai.html#g7">다른 AI 도구 › Higgsfield로 가상 모델 이미지·캐릭터 시트 만들기</a></div>
+  <h2 id="t-s2">Claude에 영상 서비스 연결</h2>
+  <div class="cos"><span class="co strong">Claude 앱</span></div>
+  <p>커넥터에 없는 서비스는 서비스 사이트의 MCP 주소를 복사해 커스텀 커넥터로 붙입니다. 기획은 Claude가, 생성은 서비스의 크레딧으로 처리됩니다.</p>
+  <h3>따라 하기</h3><ol class="steps"><li>Claude <code>설정</code>의 <code>커넥터</code>로 들어갑니다.</li><li>서비스 이름(예: <code>Higgsfield</code>)을 검색해 연결됩니다.</li><li>없으면 <code>커스텀 커넥터 추가</code>를 누릅니다.</li><li>서비스 사이트의 <code>MCP</code> 메뉴에서 Claude용 URL을 복사해 붙여 넣습니다.</li><li>로그인으로 허용하고 크레딧 잔액 확인으로 연결을 시험합니다.</li></ol>
+  <div class="example"><div class="muted small">예시 프롬프트</div><pre>힉스필드 MCP로 크레딧 잔액과 요금제를 확인해 줘.</pre><button class="copy" type="button">복사</button></div>
+  <ul class="tips"><li>공식 MCP만 쓰는 것이 안전합니다.</li><li>크레딧을 쓰기 전에 승인을 묻게 하세요.</li></ul>
+  <h3>자세한 기능 가이드</h3><div class="refs"><a class="refl" href="../guide/connect.html#g3">MCP·커넥터 연결 › 커스텀 커넥터로 외부 서비스 연결하기</a></div>
+  <h3>참고 영상</h3><div class="vchips one"><a class="vchip" href="https://www.youtube.com/watch?v=GOb50YjFmSo" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/GOb50YjFmSo/mqdefault.jpg" alt="" loading="lazy"><span><b>클로드와 힉스필드로 쇼핑 브랜드·쇼츠·랜딩 만들기</b><span class="muted">온선 [온라인 선생님]  · 2026-11-16</span></span></a><a class="vchip" href="https://www.youtube.com/watch?v=HTZ9mxo8DRg" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/HTZ9mxo8DRg/mqdefault.jpg" alt="" loading="lazy"><span><b>힉스필드와 클로드 연결로 영상·광고 자동화</b><span class="muted">신영선의 AI탐구 · 2026-11-12</span></span></a><a class="vchip" href="https://www.youtube.com/watch?v=zmyZqqiIDxU" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/zmyZqqiIDxU/mqdefault.jpg" alt="" loading="lazy"><span><b>클로드와 힉스필드 MCP로 AI 드라마 만들기</b><span class="muted">신영선의 AI탐구 · 2026-11-10</span></span></a><a class="vchip" href="https://www.youtube.com/watch?v=_ujUjF3253I" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/_ujUjF3253I/mqdefault.jpg" alt="" loading="lazy"><span><b>Claude에 Artlist MCP 연결해 상세페이지 만들기</b><span class="muted">온선 [온라인 선생님]  · 2026-10-19</span></span></a></div>
+  <label class="donel"><input type="checkbox" class="donebox" data-id="s2"> 이 단계 완료</label>
+  <div class="dr-nav"><button type="button" class="nav-b" data-go="s1">← 주제와 대본 구조 잡기</button><button type="button" class="nav-b next" data-go="s3">캐릭터 이미지·시트 만들기 →</button></div>
+</dialog><dialog class="drawer" id="d-s3" aria-labelledby="t-s3">
+  <div class="dr-head"><span class="muted small">3 / 7 · 제작</span>
+    <button type="button" class="x" data-close aria-label="닫기">✕</button></div>
+  <h2 id="t-s3">캐릭터 이미지·시트 만들기</h2>
+  <div class="cos"><span class="co strong">힉스필드</span></div>
+  <p>영상 속 인물이 바뀌지 않도록 전신 이미지와 캐릭터 시트를 먼저 만듭니다. 이 기준 이미지가 이후 모든 영상의 바탕이 됩니다.</p>
+  <h3>따라 하기</h3><ol class="steps"><li>힉스필드 상단에서 <code>이미지</code>를 선택합니다.</li><li>모델의 외모·의상·분위기를 적고 전신 사진을 요청합니다.</li><li>모델과 비율·해상도를 정해 <code>생성하기</code>를 누릅니다.</li><li>만든 이미지를 첨부해 캐릭터 시트를 요청합니다.</li></ol>
+  <div class="example"><div class="muted small">예시 프롬프트</div><pre>첨부한 이미지를 기준으로 동일한 인물의 캐릭터 시트를 만들어 줘. 얼굴, 헤어스타일, 의상, 신체 비율을 모두 동일하게 유지해 줘.</pre><button class="copy" type="button">복사</button></div>
+  <ul class="tips"><li>전신으로 만들어야 하반신이 임의로 표현되지 않습니다.</li><li>해상도·장수를 올리면 크레딧이 더 듭니다.</li></ul>
+  <h3>자세한 기능 가이드</h3><div class="refs"><a class="refl" href="../guide/other-ai.html#g7">다른 AI 도구 › 힉스필드로 가상 모델 이미지와 캐릭터 시트 만들기</a></div>
   <h3>참고 영상</h3><div class="vchips one"><a class="vchip" href="https://www.youtube.com/watch?v=x9NIecTOxCo" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/x9NIecTOxCo/mqdefault.jpg" alt="" loading="lazy"><span><b>힉스필드로 AI 모델 이미지부터 영상까지 만들기</b><span class="muted">온선 [온라인 선생님]  · 2026-11-09</span></span></a></div>
   <label class="donel"><input type="checkbox" class="donebox" data-id="s3"> 이 단계 완료</label>
-  <div class="dr-nav"><button type="button" class="nav-b" data-go="s2">← 대본을 컷 표로 쓰기</button><button type="button" class="nav-b next" data-go="s4">이미지로 구도 먼저 정하기 →</button></div>
+  <div class="dr-nav"><button type="button" class="nav-b" data-go="s2">← Claude에 영상 서비스 연결</button><button type="button" class="nav-b next" data-go="s4">장면별 영상 만들기 →</button></div>
 </dialog><dialog class="drawer" id="d-s4" aria-labelledby="t-s4">
-  <div class="dr-head"><span class="muted small">4 / 7 · 이미지</span>
+  <div class="dr-head"><span class="muted small">4 / 7 · 제작</span>
     <button type="button" class="x" data-close aria-label="닫기">✕</button></div>
-  <h2 id="t-s4">이미지로 구도 먼저 정하기</h2>
-  <div class="cos"><span class="co strong">Higgsfield</span></div>
-  <p>이미지로 구도와 인물을 먼저 확정한 뒤 영상으로 넘기면 일관성이 높고 영상 크레딧을 아낍니다. 대부분의 도구에 적용되는 방식입니다.</p>
-  <h3>따라 하기</h3><ol class="steps"><li><code>Create Image</code>에서 참고 사진을 첨부하고 같은 인물을 유지하라는 프롬프트를 씁니다.</li><li>모델·퀄리티·화질·비율을 고르고 <code>Generate</code>를 누릅니다.</li><li>마음에 안 들면 <code>Recreate</code>로 다시 만듭니다.</li><li><code>Turn to Video</code>로 이미지를 영상으로 넘깁니다.</li></ol>
-  <div class="example"><div class="muted small">예시 프롬프트</div><pre>같은 사람을 유지해 줘. 같은 얼굴, 같은 아이덴티티. 원본 그대로 100% 유지하고 다시 그리거나 변형하지 마.</pre><button class="copy" type="button">복사</button></div>
-  <ul class="tips"><li>처음에는 낮은 화질로 시험하고 마음에 들면 올리세요.</li><li>같은 프롬프트여도 결과가 달라 긴 영상은 짧은 클립을 이어 붙입니다.</li></ul>
-  <h3>자세한 기능 가이드</h3><div class="refs"><a class="refl" href="../guide/other-ai.html#g8">다른 AI 도구 › 이미지로 먼저 정하고 영상 만들기</a></div>
-  <h3>참고 영상</h3><div class="vchips one"><a class="vchip" href="https://www.youtube.com/watch?v=HTZ9mxo8DRg" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/HTZ9mxo8DRg/mqdefault.jpg" alt="" loading="lazy"><span><b>힉스필드와 클로드 연결로 영상·광고 자동화</b><span class="muted">신영선의 AI탐구 · 2026-11-12</span></span></a><a class="vchip" href="https://www.youtube.com/watch?v=x9NIecTOxCo" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/x9NIecTOxCo/mqdefault.jpg" alt="" loading="lazy"><span><b>힉스필드로 AI 모델 이미지부터 영상까지 만들기</b><span class="muted">온선 [온라인 선생님]  · 2026-11-09</span></span></a><a class="vchip" href="https://www.youtube.com/watch?v=Nc6ywbkTmZU" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/Nc6ywbkTmZU/mqdefault.jpg" alt="" loading="lazy"><span><b>힉스필드 AI로 릴스·쇼츠용 영상 만드는 법</b><span class="muted">온선 [온라인 선생님]  · 2026-07-24</span></span></a></div>
+  <h2 id="t-s4">장면별 영상 만들기</h2>
+  <div class="cos"><span class="co strong">힉스필드</span></div>
+  <p>캐릭터 시트나 이전 영상을 레퍼런스로 넣어 같은 얼굴과 옷의 인물이 여러 장면에 나오게 합니다. 이미지로 구도를 먼저 확정하면 크레딧을 아낍니다.</p>
+  <h3>따라 하기</h3><ol class="steps"><li>힉스필드 상단에서 <code>비디오</code>를 선택합니다.</li><li>레퍼런스에 캐릭터 시트를 첨부하고 <code>@</code>로 지정합니다.</li><li>동작을 적고 모델과 길이·비율을 정해 <code>생성하기</code>를 누릅니다.</li><li>다음 장면은 이전 영상을 함께 넣고 이어지는 장면이라고 적습니다.</li></ol>
+  
+  <ul class="tips"><li>프롬프트에 인물 이름을 쓰면 생성이 안 될 수 있어 &#x27;20대 후반의 한 여성&#x27;처럼 씁니다.</li><li>영상이 길거나 품질이 높을수록 크레딧이 늘어납니다.</li></ul>
+  <h3>자세한 기능 가이드</h3><div class="refs"><a class="refl" href="../guide/other-ai.html#g8">다른 AI 도구 › 캐릭터 시트로 일관된 AI 영상 만들기</a><a class="refl" href="../guide/other-ai.html#g9">다른 AI 도구 › 아트리스트로 광고·멀티샷 영상 만들기</a></div>
+  <h3>참고 영상</h3><div class="vchips one"><a class="vchip" href="https://www.youtube.com/watch?v=bH09JfKhNvk" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/bH09JfKhNvk/mqdefault.jpg" alt="" loading="lazy"><span><b>Seedance 2.5와 Pollo AI로 3분 단편영화 만들기</b><span class="muted">온선 [온라인 선생님]  · 2026-08-15</span></span></a><a class="vchip" href="https://www.youtube.com/watch?v=F5eZKv65YSE" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/F5eZKv65YSE/mqdefault.jpg" alt="" loading="lazy"><span><b>MiniMax H3 옴니 레퍼런스로 일관된 인물 영상 만들기</b><span class="muted">온선 [온라인 선생님]  · 2026-08-25</span></span></a><a class="vchip" href="https://www.youtube.com/watch?v=Nc6ywbkTmZU" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/Nc6ywbkTmZU/mqdefault.jpg" alt="" loading="lazy"><span><b>힉스필드 AI로 릴스·쇼츠용 영상 만드는 법</b><span class="muted">온선 [온라인 선생님]  · 2026-07-24</span></span></a><a class="vchip" href="https://www.youtube.com/watch?v=x9NIecTOxCo" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/x9NIecTOxCo/mqdefault.jpg" alt="" loading="lazy"><span><b>힉스필드로 AI 모델 이미지부터 영상까지 만들기</b><span class="muted">온선 [온라인 선생님]  · 2026-11-09</span></span></a></div>
   <label class="donel"><input type="checkbox" class="donebox" data-id="s4"> 이 단계 완료</label>
-  <div class="dr-nav"><button type="button" class="nav-b" data-go="s3">← 인물 이미지·캐릭터 시트</button><button type="button" class="nav-b next" data-go="s5">영상 클립 생성하기 →</button></div>
+  <div class="dr-nav"><button type="button" class="nav-b" data-go="s3">← 캐릭터 이미지·시트 만들기</button><button type="button" class="nav-b next" data-go="s5">마음에 안 드는 구간만 고치기 →</button></div>
 </dialog><dialog class="drawer" id="d-s5" aria-labelledby="t-s5">
-  <div class="dr-head"><span class="muted small">5 / 7 · 영상</span>
+  <div class="dr-head"><span class="muted small">5 / 7 · 제작</span>
     <button type="button" class="x" data-close aria-label="닫기">✕</button></div>
-  <h2 id="t-s5">영상 클립 생성하기</h2>
-  <div class="cos"><span class="co strong">Seedance 2.5</span></div>
-  <p>제품·배경·인물 이미지를 레퍼런스로 넣어 짧은 영상을 만듭니다. 수정은 생성된 영상을 첨부해 바꿀 부분만 요청합니다.</p>
-  <h3>따라 하기</h3><ol class="steps"><li><code>비디오</code>로 바꾸고 <code>올 모델스</code>에서 <code>Seedance 2.5</code>를 선택합니다.</li><li>길이와 화질을 정하고 소리가 필요하면 오디오를 켭니다.</li><li><code>+</code>를 눌러 <code>이미지 레퍼런스</code>로 사진·배경·렌더링 이미지를 추가합니다.</li><li>프롬프트를 쓰고 <code>제너레이트</code>를 누릅니다.</li><li>수정할 때는 먼저 생성한 영상을 레퍼런스로 첨부하고 바꿀 부분만 입력합니다.</li></ol>
-  
-  <ul class="tips"><li>시작·끝 프레임이 아니라 이미지 레퍼런스로 넣어야 합니다.</li><li>엄격한 브랜드 가이드가 필요한 광고는 실제 촬영과 후반 작업이 필요할 수 있습니다.</li></ul>
-  <h3>자세한 기능 가이드</h3><div class="refs"><a class="refl" href="../guide/other-ai.html#g9">다른 AI 도구 › Seedance 2.5로 30초 광고 영상 만들기</a></div>
-  <h3>참고 영상</h3><div class="vchips one"><a class="vchip" href="https://www.youtube.com/watch?v=VeRMp1dTtDo" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/VeRMp1dTtDo/mqdefault.jpg" alt="" loading="lazy"><span><b>Seedance 2.5로 30초 자동차 광고 프리비즈 만들기</b><span class="muted">온선 [온라인 선생님]  · 2026-08-31</span></span></a></div>
-  <label class="donel"><input type="checkbox" class="donebox" data-id="s5"> 이 단계 완료</label>
-  <div class="dr-nav"><button type="button" class="nav-b" data-go="s4">← 이미지로 구도 먼저 정하기</button><button type="button" class="nav-b next" data-go="s6">AI 목소리 입히기 →</button></div>
-</dialog><dialog class="drawer" id="d-s6" aria-labelledby="t-s6">
-  <div class="dr-head"><span class="muted small">6 / 7 · 영상</span>
-    <button type="button" class="x" data-close aria-label="닫기">✕</button></div>
-  <h2 id="t-s6">AI 목소리 입히기</h2>
-  <div class="cos"><span class="co strong">ElevenLabs</span></div>
-  <p>대사를 음성으로 만들고 감정 태그로 연기를 조절합니다. 내 목소리를 복제할 수도 있지만 다른 사람의 목소리는 동의 없이 복제하지 않습니다.</p>
-  <h3>따라 하기</h3><ol class="steps"><li>ElevenLabs에서 스피치 만들기 기능을 엽니다.</li><li>대사를 입력하고 <code>Eleven v4</code>로 생성해 들어 봅니다.</li><li>대사 안에 whispers, sarcastic 같은 감정 태그를 넣고 문장부호로 억양을 보강합니다.</li><li>내 목소리가 필요하면 <code>Create Voice</code>에서 <code>Instant Voice</code>로 약 30~40초를 녹음합니다.</li></ol>
-  
-  <ul class="tips"><li>즉석 복제는 70% 정도 비슷하고, 더 정확한 전문 복제는 약 2시간 분량의 음원이 필요합니다.</li><li>최근 영상은 v4가 감정 표현이 낫다고 평가합니다.</li></ul>
-  <h3>자세한 기능 가이드</h3><div class="refs"><a class="refl" href="../guide/other-ai.html#g12">다른 AI 도구 › ElevenLabs로 AI 목소리 만들고 연기시키기</a></div>
-  <h3>참고 영상</h3><div class="vchips one"><a class="vchip" href="https://www.youtube.com/watch?v=OFqA6OUTzDQ" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/OFqA6OUTzDQ/mqdefault.jpg" alt="" loading="lazy"><span><b>ElevenLabs로 내 목소리 복제해 AI와 비교하기</b><span class="muted">커리어해커 알렉스 · 2026-10-26</span></span></a><a class="vchip" href="https://www.youtube.com/watch?v=p4eCaA9zqeI" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/p4eCaA9zqeI/mqdefault.jpg" alt="" loading="lazy"><span><b>Artlist AI 아바타로 촬영 없이 말하는 영상 만들기</b><span class="muted">온선 [온라인 선생님]  · 2026-06-17</span></span></a></div>
-  <label class="donel"><input type="checkbox" class="donebox" data-id="s6"> 이 단계 완료</label>
-  <div class="dr-nav"><button type="button" class="nav-b" data-go="s5">← 영상 클립 생성하기</button><button type="button" class="nav-b next" data-go="s7">일부 구간만 다시 만들기 →</button></div>
-</dialog><dialog class="drawer" id="d-s7" aria-labelledby="t-s7">
-  <div class="dr-head"><span class="muted small">7 / 7 · 다듬기</span>
-    <button type="button" class="x" data-close aria-label="닫기">✕</button></div>
-  <h2 id="t-s7">일부 구간만 다시 만들기</h2>
+  <h2 id="t-s5">마음에 안 드는 구간만 고치기</h2>
   <div class="cos"><span class="co strong">Newtake</span></div>
-  <p>완성된 영상에서 바꿀 구간만 지정해 소품이나 모델을 교체합니다. 구간이 짧을수록 크레딧이 덜 듭니다.</p>
-  <h3>따라 하기</h3><ol class="steps"><li>만든 영상을 선택하고 왼쪽 위의 <code>구간 리메이크</code>를 누릅니다.</li><li>바꿀 구간을 늘리거나 줄여 지정합니다.</li><li>바꿀 제품이나 모델 이미지를 끌어다 연결합니다.</li><li>바꿀 내용을 입력해 생성하고 원본과 결과를 비교합니다.</li></ol>
+  <p>영상 전체를 다시 만드는 대신 바꿀 구간만 다시 생성합니다. 모델이나 제품만 교체하는 식으로 크레딧을 아낄 수 있습니다.</p>
+  <h3>따라 하기</h3><ol class="steps"><li>Newtake에서 영상을 선택하고 <code>구간 리메이크</code>를 누릅니다.</li><li>바꿀 구간을 늘리거나 줄여 지정합니다.</li><li>바꿀 이미지를 연결하고 바꿀 내용을 입력해 생성합니다.</li><li>원본과 결과를 비교합니다.</li></ol>
   <div class="example"><div class="muted small">예시 프롬프트</div><pre>선글라스를 안경으로 바꿔 줘</pre><button class="copy" type="button">복사</button></div>
-  <ul class="tips"><li>프롬프트에 어떤 이미지의 인물인지 구체적으로 써야 엉뚱한 인물이 섞이지 않습니다.</li><li>AI가 다시 생성하므로 모든 세부가 완전히 같지는 않습니다.</li></ul>
-  <h3>자세한 기능 가이드</h3><div class="refs"><a class="refl" href="../guide/other-ai.html#g11">다른 AI 도구 › 영상 일부 구간만 다시 만들기</a></div>
-  <h3>참고 영상</h3><div class="vchips one"><a class="vchip" href="https://www.youtube.com/watch?v=mBFCyvGjMGA" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/mBFCyvGjMGA/mqdefault.jpg" alt="" loading="lazy"><span><b>Newtake 구간 리메이크로 AI 영상 일부만 바꾸기</b><span class="muted">온선 [온라인 선생님]  · 2026-10-26</span></span></a></div>
+  <ul class="tips"><li>구간이 길수록 크레딧이 많이 듭니다.</li><li>세부가 완전히 같지는 않을 수 있습니다.</li></ul>
+  <h3>자세한 기능 가이드</h3><div class="refs"><a class="refl" href="../guide/other-ai.html#g10">다른 AI 도구 › Newtake로 영상 만들고 구간만 바꾸기</a></div>
+  <h3>참고 영상</h3><div class="vchips one"><a class="vchip" href="https://www.youtube.com/watch?v=mBFCyvGjMGA" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/mBFCyvGjMGA/mqdefault.jpg" alt="" loading="lazy"><span><b>Newtake 구간 리메이크로 AI 영상 일부만 바꾸기</b><span class="muted">온선 [온라인 선생님]  · 2026-10-26</span></span></a><a class="vchip" href="https://www.youtube.com/watch?v=y6TF3XDyp9M" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/y6TF3XDyp9M/mqdefault.jpg" alt="" loading="lazy"><span><b>이미지 한 장으로 여러 앵글 영상 만들기 (Newtake)</b><span class="muted">온선 [온라인 선생님]  · 2026-09-28</span></span></a><a class="vchip" href="https://www.youtube.com/watch?v=fOFP7sHSdUM" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/fOFP7sHSdUM/mqdefault.jpg" alt="" loading="lazy"><span><b>아이디어만 넣으면 광고 영상 완성, Newtake</b><span class="muted">온선 [온라인 선생님]  · 2026-08-11</span></span></a></div>
+  <label class="donel"><input type="checkbox" class="donebox" data-id="s5"> 이 단계 완료</label>
+  <div class="dr-nav"><button type="button" class="nav-b" data-go="s4">← 장면별 영상 만들기</button><button type="button" class="nav-b next" data-go="s6">목소리·말하는 아바타 입히기 →</button></div>
+</dialog><dialog class="drawer" id="d-s6" aria-labelledby="t-s6">
+  <div class="dr-head"><span class="muted small">6 / 7 · 마무리</span>
+    <button type="button" class="x" data-close aria-label="닫기">✕</button></div>
+  <h2 id="t-s6">목소리·말하는 아바타 입히기</h2>
+  <div class="cos"><span class="co strong">Artlist</span></div>
+  <p>사진과 음성 파일만으로 말하는 영상을 만들 수 있습니다. 다른 사람의 목소리나 얼굴은 동의 없이 복제하지 않습니다.</p>
+  <h3>따라 하기</h3><ol class="steps"><li>Artlist <code>AI 툴킷</code>에서 아바타 모델을 선택합니다.</li><li><code>업로드 이미지</code>와 <code>업로드 오디오</code>를 넣습니다.</li><li><code>제너레이트</code>를 눌러 결과를 확인합니다.</li><li>영상 길이와 음성 길이를 맞춰 끊김을 막습니다.</li></ol>
+  
+  <ul class="tips"><li>처음에는 저화질로 생성해 보고 잘 나오면 업스케일하세요.</li><li>아바타 영상은 음성 파일의 내용이 대사가 됩니다.</li></ul>
+  <h3>자세한 기능 가이드</h3><div class="refs"><a class="refl" href="../guide/other-ai.html#g11">다른 AI 도구 › AI 인플루언서·말하는 아바타 영상 만들기</a></div>
+  <h3>참고 영상</h3><div class="vchips one"><a class="vchip" href="https://www.youtube.com/watch?v=7QmjzGeACPg" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/7QmjzGeACPg/mqdefault.jpg" alt="" loading="lazy"><span><b>내 영상 하나로 AI 인플루언서 만들기</b><span class="muted">신영선의 AI탐구 · 2026-12-20</span></span></a><a class="vchip" href="https://www.youtube.com/watch?v=p4eCaA9zqeI" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/p4eCaA9zqeI/mqdefault.jpg" alt="" loading="lazy"><span><b>Artlist AI 아바타로 촬영 없이 말하는 영상 만들기</b><span class="muted">온선 [온라인 선생님]  · 2026-06-17</span></span></a></div>
+  <label class="donel"><input type="checkbox" class="donebox" data-id="s6"> 이 단계 완료</label>
+  <div class="dr-nav"><button type="button" class="nav-b" data-go="s5">← 마음에 안 드는 구간만 고치기</button><button type="button" class="nav-b next" data-go="s7">썸네일 기획하고 올리기 →</button></div>
+</dialog><dialog class="drawer" id="d-s7" aria-labelledby="t-s7">
+  <div class="dr-head"><span class="muted small">7 / 7 · 마무리</span>
+    <button type="button" class="x" data-close aria-label="닫기">✕</button></div>
+  <h2 id="t-s7">썸네일 기획하고 올리기</h2>
+  <div class="cos"><span class="co strong">유튜브</span></div>
+  <p>잘된 영상의 썸네일 공통점을 찾아 내 썸네일을 기획합니다. 완성한 영상은 스마트폰 앱으로도 올리고 수정할 수 있습니다.</p>
+  <h3>따라 하기</h3><ol class="steps"><li>같은 주제에서 잘된 영상의 썸네일 공통점을 찾습니다.</li><li>내 썸네일 문구와 구도를 정합니다.</li><li>영상을 업로드하고 제목·썸네일을 설정합니다.</li><li>올린 뒤 수정이나 삭제가 필요하면 스튜디오 앱에서 합니다.</li></ol>
+  
+  <ul class="tips"><li>AI 영상으로 어떤 가치를 주는지 스스로 점검해 보세요.</li></ul>
+  
+  <h3>참고 영상</h3><div class="vchips one"><a class="vchip" href="https://www.youtube.com/watch?v=ifMefWV2fFU" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/ifMefWV2fFU/mqdefault.jpg" alt="" loading="lazy"><span><b>스마트폰으로 유튜브 영상 올리고 수정·삭제하기</b><span class="muted">온선 [온라인 선생님]  · 2023-07-02</span></span></a><a class="vchip" href="https://www.youtube.com/watch?v=cEJ29LEBkEY" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/cEJ29LEBkEY/mqdefault.jpg" alt="" loading="lazy"><span><b>조회수를 올리는 유튜브 썸네일 기획법</b><span class="muted">온선 [온라인 선생님]  · 2023-11-12</span></span></a></div>
   <label class="donel"><input type="checkbox" class="donebox" data-id="s7"> 이 단계 완료</label>
-  <div class="dr-nav"><button type="button" class="nav-b" data-go="s6">← AI 목소리 입히기</button><span></span></div>
+  <div class="dr-nav"><button type="button" class="nav-b" data-go="s6">← 목소리·말하는 아바타 입히기</button><span></span></div>
 </dialog>
 </main>
 <footer class="foot">
