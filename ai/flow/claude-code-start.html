@@ -1,0 +1,194 @@
+<!doctype html>
+<html data-skin="ai" lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claude Code로 첫 프로젝트 | AI 활용 따라하기</title>
+<meta name="description" content="Claude 공식 채널과 국내외 AI 전문가들의 유튜브 영상을 매일 모니터링해 기능별 따라 하기 가이드로 정리합니다.">
+<meta property="og:title" content="Claude Code로 첫 프로젝트 | AI 활용 따라하기">
+<meta property="og:description" content="Claude 공식 채널과 국내외 AI 전문가들의 유튜브 영상을 매일 모니터링해 기능별 따라 하기 가이드로 정리합니다.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../../assets/style.css">
+<meta name="color-scheme" content="dark"><meta name="theme-color" content="#07080d"><style>html{background:#07080d}</style><link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700;900&display=swap"><link rel="stylesheet" href="https://changhoonchoi-droid.github.io/assets/tm-skin.css"></head>
+<body class="ai">
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="../index.html"><span class="dot"></span>AI 활용 따라하기</a>
+    <nav><a href="https://changhoonchoi-droid.github.io/">🏠 홈</a><a href="../index.html#flows">목표별 지도</a><a href="../index.html">가이드</a><a href="../videos.html">전체 영상</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<section class="hero">
+  <div class="date"><a href="../index.html">목표별 지도</a> › Claude Code로 첫 프로젝트</div>
+  <h1>Claude Code로 첫 프로젝트</h1>
+  <p>설치부터 규칙 설정, 계획·구현, 반복 작업 저장까지 Claude Code의 기본 사용 흐름을 익힙니다.</p>
+  <div class="wf-facts"><span><b>결과물</b> 규칙 파일과 스킬이 갖춰진 나만의 Claude Code 작업 환경</span><span><b>난이도</b> 중급</span>
+    <span><b>시간</b> 처음 2~4시간</span><span><b>단계</b> 7개</span></div>
+  <div class="cos"><span class="co">Claude Code</span><span class="co">CLAUDE.md</span><span class="co">스킬</span><span class="co">Claude 데스크톱·모바일</span></div>
+</section>
+<div class="prog"><div class="prog-track"><div id="prog-bar"></div></div><span id="prog-txt" class="muted small"></span>
+  <button type="button" id="reset" class="linkish small">처음부터</button></div>
+<p class="muted small hint">카드를 누르면 단계별 세부 방법이 열립니다. 점선 카드는 영상 밖에서 덧붙인 보충 단계입니다. · 2026-12-31 갱신</p>
+<div class="flow" style="--cols:3"><div class="phase"><div class="phase-h"><span>1</span>준비</div>
+  <div class="nodes"><button class="node" type="button" data-id="s1" aria-haspopup="dialog">
+  <span class="num">1</span>
+  <span class="nbody"><span class="nt">설치하고 첫 실행하기</span><span class="ns">내게 맞는 방식으로 설치</span>
+  <span class="ntool">Claude Code</span></span><span class="check" aria-hidden="true">✓</span></button><button class="node" type="button" data-id="s2" aria-haspopup="dialog">
+  <span class="num">2</span>
+  <span class="nbody"><span class="nt">권한 모드 이해하기</span><span class="ns">Shift+Tab으로 허락 방식 전환</span>
+  <span class="ntool">Claude Code</span></span><span class="check" aria-hidden="true">✓</span></button></div></div><div class="phase"><div class="phase-h"><span>2</span>일하기</div>
+  <div class="nodes"><button class="node" type="button" data-id="s3" aria-haspopup="dialog">
+  <span class="num">3</span>
+  <span class="nbody"><span class="nt">규칙을 CLAUDE.md에 적기</span><span class="ns">매번 설명하지 않게 기억시키기</span>
+  <span class="ntool">CLAUDE.md</span></span><span class="check" aria-hidden="true">✓</span></button><button class="node" type="button" data-id="s4" aria-haspopup="dialog">
+  <span class="num">4</span>
+  <span class="nbody"><span class="nt">계획 세우고 구현하기</span><span class="ns">계획 모드 → 승인 → 확인 → 커밋</span>
+  <span class="ntool">Claude Code</span></span><span class="check" aria-hidden="true">✓</span></button><button class="node" type="button" data-id="s5" aria-haspopup="dialog">
+  <span class="num">5</span>
+  <span class="nbody"><span class="nt">컨텍스트 관리하기</span><span class="ns">작업 기억을 확인하고 정리</span>
+  <span class="ntool">Claude Code</span></span><span class="check" aria-hidden="true">✓</span></button></div></div><div class="phase"><div class="phase-h"><span>3</span>키우기</div>
+  <div class="nodes"><button class="node" type="button" data-id="s6" aria-haspopup="dialog">
+  <span class="num">6</span>
+  <span class="nbody"><span class="nt">반복 작업을 스킬로 저장</span><span class="ns">같은 양식은 한 번만 설명</span>
+  <span class="ntool">Claude Code</span></span><span class="check" aria-hidden="true">✓</span></button><button class="node" type="button" data-id="s7" aria-haspopup="dialog">
+  <span class="num">7</span>
+  <span class="nbody"><span class="nt">휴대폰으로 세션 이어가기</span><span class="ns">원격 제어로 어디서나 확인</span>
+  <span class="ntool">Claude Code</span></span><span class="check" aria-hidden="true">✓</span></button></div></div></div>
+<dialog class="drawer" id="d-s1" aria-labelledby="t-s1">
+  <div class="dr-head"><span class="muted small">1 / 7 · 준비</span>
+    <button type="button" class="x" data-close aria-label="닫기">✕</button></div>
+  <h2 id="t-s1">설치하고 첫 실행하기</h2>
+  <div class="cos"><span class="co strong">Claude Code</span></div>
+  <p>터미널, VS Code, 데스크톱 앱 중 편한 방식으로 설치합니다. 처음에는 코드를 쓰게 하지 말고 질문부터 합니다.</p>
+  <h3>따라 하기</h3><ol class="steps"><li>공식 안내의 설치 명령을 실행하거나 VS Code 확장을 설치합니다.</li><li>작업할 프로젝트 폴더에서 <code>claude</code>를 실행합니다.</li><li>테마를 고르고 Claude 계정으로 로그인합니다.</li><li>폴더 신뢰 화면을 확인하고 허용합니다.</li><li>코드베이스에 대한 질문으로 시작합니다.</li></ol>
+  <div class="example"><div class="muted small">예시 프롬프트</div><pre>이 프로젝트의 폴더 구조와 주요 파일이 무엇을 하는지 설명해 줘.</pre><button class="copy" type="button">복사</button></div>
+  <ul class="tips"><li>실행한 폴더 전체에 접근 권한이 생기니 폴더를 신중히 고르세요.</li></ul>
+  <h3>자세한 기능 가이드</h3><div class="refs"><a class="refl" href="../guide/code-basics.html#g1">Claude Code 기본 › Claude Code 설치하고 첫 실행하기</a><a class="refl" href="../guide/code-basics.html#g2">Claude Code 기본 › VS Code·JetBrains에서 Claude Code 쓰기</a></div>
+  <h3>참고 영상</h3><div class="vchips one"><a class="vchip" href="https://www.youtube.com/watch?v=0kILa02vKuI" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/0kILa02vKuI/mqdefault.jpg" alt="" loading="lazy"><span><b>Claude Code 설치하기</b><span class="muted">Claude (공식) · 2026-05-14</span></span></a><a class="vchip" href="https://www.youtube.com/watch?v=iF9iV4xponk" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/iF9iV4xponk/mqdefault.jpg" alt="" loading="lazy"><span><b>Claude Code로 보는 에이전트 코딩의 미래</b><span class="muted">Anthropic (공식) · 2025-09-02</span></span></a><a class="vchip" href="https://www.youtube.com/watch?v=Yf_1w00qIKc" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/Yf_1w00qIKc/mqdefault.jpg" alt="" loading="lazy"><span><b>Claude Code 개발자와의 대화: 시작부터 활용 팁까지</b><span class="muted">Anthropic (공식) · 2025-06-04</span></span></a></div>
+  <label class="donel"><input type="checkbox" class="donebox" data-id="s1"> 이 단계 완료</label>
+  <div class="dr-nav"><span></span><button type="button" class="nav-b next" data-go="s2">권한 모드 이해하기 →</button></div>
+</dialog><dialog class="drawer" id="d-s2" aria-labelledby="t-s2">
+  <div class="dr-head"><span class="muted small">2 / 7 · 준비</span>
+    <button type="button" class="x" data-close aria-label="닫기">✕</button></div>
+  <h2 id="t-s2">권한 모드 이해하기</h2>
+  <div class="cos"><span class="co strong">Claude Code</span></div>
+  <p>Claude Code는 파일 수정·명령 실행 전에 허락을 묻습니다. 모드를 바꿔 안전과 편의의 균형을 맞춥니다.</p>
+  <h3>따라 하기</h3><ol class="steps"><li>실행 중 <code>Shift+Tab</code>을 눌러 모드를 전환합니다.</li><li>기본 모드는 수정과 명령 전에 매번 묻습니다.</li><li><code>Auto accept edits</code>는 수정만 자동 승인합니다.</li><li><code>Plan mode</code>는 읽기만 하며 계획을 세웁니다.</li></ol>
+  
+  <ul class="tips"><li>권한을 모두 건너뛰는 설정은 범위를 확인한 뒤에만 켜세요.</li></ul>
+  <h3>자세한 기능 가이드</h3><div class="refs"><a class="refl" href="../guide/code-basics.html#g4">Claude Code 기본 › 권한 모드 이해하고 전환하기</a></div>
+  <h3>참고 영상</h3><div class="vchips one"><a class="vchip" href="https://www.youtube.com/watch?v=6bs5b4FltCU" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/6bs5b4FltCU/mqdefault.jpg" alt="" loading="lazy"><span><b>Claude Code의 작동 원리</b><span class="muted">Claude (공식) · 2026-05-14</span></span></a><a class="vchip" href="https://www.youtube.com/watch?v=gbetp6D7J_Q" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/gbetp6D7J_Q/mqdefault.jpg" alt="" loading="lazy"><span><b>Claude Code 첫 프롬프트 작성하기</b><span class="muted">Claude (공식) · 2026-05-15</span></span></a><a class="vchip" href="https://www.youtube.com/watch?v=NOe0m1TTA5w" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/NOe0m1TTA5w/mqdefault.jpg" alt="" loading="lazy"><span><b>클로드 코드로 영상 편집 자동화하기 (왕초보용)</b><span class="muted">신영선의 AI탐구 · 2026-11-21</span></span></a></div>
+  <label class="donel"><input type="checkbox" class="donebox" data-id="s2"> 이 단계 완료</label>
+  <div class="dr-nav"><button type="button" class="nav-b" data-go="s1">← 설치하고 첫 실행하기</button><button type="button" class="nav-b next" data-go="s3">규칙을 CLAUDE.md에 적기 →</button></div>
+</dialog><dialog class="drawer" id="d-s3" aria-labelledby="t-s3">
+  <div class="dr-head"><span class="muted small">3 / 7 · 일하기</span>
+    <button type="button" class="x" data-close aria-label="닫기">✕</button></div>
+  <h2 id="t-s3">규칙을 CLAUDE.md에 적기</h2>
+  <div class="cos"><span class="co strong">CLAUDE.md</span></div>
+  <p>CLAUDE.md는 세션을 시작할 때마다 자동으로 읽는 규칙 파일입니다. 스택, 명령어, 스타일을 적어 두면 첫 응답부터 품질이 좋아집니다.</p>
+  <h3>따라 하기</h3><ol class="steps"><li>프로젝트 폴더에서 <code>/init</code>을 실행합니다.</li><li>스택, 명령어, 코드 스타일이 맞는지 확인하고 고칩니다.</li><li>반복해서 바로잡은 규칙은 저장하라고 요청합니다.</li><li>프로젝트용 파일은 팀과 공유합니다.</li></ol>
+  <div class="example"><div class="muted small">예시 프롬프트</div><pre>방금 우리가 정한 &quot;커밋 메시지는 한국어로 쓴다&quot;는 규칙을 CLAUDE.md에 저장해 줘.</pre><button class="copy" type="button">복사</button></div>
+  <ul class="tips"><li>200줄 이내로, 매뉴얼이 아니라 지도처럼 쓰세요.</li><li>자동 생성된 파일은 사람이 검수합니다.</li></ul>
+  <h3>자세한 기능 가이드</h3><div class="refs"><a class="refl" href="../guide/code-basics.html#g5">Claude Code 기본 › CLAUDE.md로 프로젝트 규칙 기억시키기</a></div>
+  <h3>참고 영상</h3><div class="vchips one"><a class="vchip" href="https://www.youtube.com/watch?v=O0FGCxkHM-U" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/O0FGCxkHM-U/mqdefault.jpg" alt="" loading="lazy"><span><b>CLAUDE.md 파일로 프로젝트 기억 심기</b><span class="muted">Claude (공식) · 2026-05-10</span></span></a><a class="vchip" href="https://www.youtube.com/watch?v=Atw3AvQMwqU" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/Atw3AvQMwqU/mqdefault.jpg" alt="" loading="lazy"><span><b>하네스 엔지니어링으로 Claude Code 앱 만들기</b><span class="muted">이동훈의 루트AI · 2026-06-15</span></span></a><a class="vchip" href="https://www.youtube.com/watch?v=Yf_1w00qIKc" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/Yf_1w00qIKc/mqdefault.jpg" alt="" loading="lazy"><span><b>Claude Code 개발자와의 대화: 시작부터 활용 팁까지</b><span class="muted">Anthropic (공식) · 2025-06-04</span></span></a></div>
+  <label class="donel"><input type="checkbox" class="donebox" data-id="s3"> 이 단계 완료</label>
+  <div class="dr-nav"><button type="button" class="nav-b" data-go="s2">← 권한 모드 이해하기</button><button type="button" class="nav-b next" data-go="s4">계획 세우고 구현하기 →</button></div>
+</dialog><dialog class="drawer" id="d-s4" aria-labelledby="t-s4">
+  <div class="dr-head"><span class="muted small">4 / 7 · 일하기</span>
+    <button type="button" class="x" data-close aria-label="닫기">✕</button></div>
+  <h2 id="t-s4">계획 세우고 구현하기</h2>
+  <div class="cos"><span class="co strong">Claude Code</span></div>
+  <p>탐색, 계획, 코딩, 커밋 순서가 기본 흐름입니다. 계획을 검토해 방향을 고친 뒤 구현하게 합니다.</p>
+  <h3>따라 하기</h3><ol class="steps"><li><code>Shift+Tab</code>으로 Plan 모드에 들어갑니다.</li><li>구현할 내용을 구체적으로 요청합니다.</li><li>계획을 검토하고 수정한 뒤 승인합니다.</li><li>테스트나 화면으로 결과를 확인합니다.</li><li>커밋 메시지를 만들어 커밋합니다.</li></ol>
+  <div class="example"><div class="muted small">예시 프롬프트</div><pre>이 저장소의 로그인 흐름을 먼저 읽고 설명해 줘. 수정하지 말고, 비밀번호 재설정 기능을 넣는 계획만 세워 줘.</pre><button class="copy" type="button">복사</button></div>
+  <ul class="tips"><li><code>내가 틀렸다면 바로잡아 달라</code>고 덧붙이면 맞장구가 줄어듭니다.</li></ul>
+  <h3>자세한 기능 가이드</h3><div class="refs"><a class="refl" href="../guide/code-basics.html#g6">Claude Code 기본 › 계획 모드로 작업 시작하기</a><a class="refl" href="../guide/code-advanced.html#g7">Claude Code 고급 › 플랜 모드로 탐색·계획·코딩·커밋 흐름 만들기</a></div>
+  <h3>참고 영상</h3><div class="vchips one"><a class="vchip" href="https://www.youtube.com/watch?v=xJQuF02NAK8" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/xJQuF02NAK8/mqdefault.jpg" alt="" loading="lazy"><span><b>Claude Code의 탐색→계획→코딩→커밋 흐름</b><span class="muted">Claude (공식) · 2026-05-17</span></span></a><a class="vchip" href="https://www.youtube.com/watch?v=gbetp6D7J_Q" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/gbetp6D7J_Q/mqdefault.jpg" alt="" loading="lazy"><span><b>Claude Code 첫 프롬프트 작성하기</b><span class="muted">Claude (공식) · 2026-05-15</span></span></a><a class="vchip" href="https://www.youtube.com/watch?v=7LWl3EbcFTc" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/7LWl3EbcFTc/mqdefault.jpg" alt="" loading="lazy"><span><b>Claude Code 플랜 모드 활용 작업법</b><span class="muted">IndyDevDan · 2025-06-16</span></span></a></div>
+  <label class="donel"><input type="checkbox" class="donebox" data-id="s4"> 이 단계 완료</label>
+  <div class="dr-nav"><button type="button" class="nav-b" data-go="s3">← 규칙을 CLAUDE.md에 적기</button><button type="button" class="nav-b next" data-go="s5">컨텍스트 관리하기 →</button></div>
+</dialog><dialog class="drawer" id="d-s5" aria-labelledby="t-s5">
+  <div class="dr-head"><span class="muted small">5 / 7 · 일하기</span>
+    <button type="button" class="x" data-close aria-label="닫기">✕</button></div>
+  <h2 id="t-s5">컨텍스트 관리하기</h2>
+  <div class="cos"><span class="co strong">Claude Code</span></div>
+  <p>읽은 파일과 대화가 모두 컨텍스트를 차지합니다. 상태를 확인하고 정리하면 품질과 사용량을 지킬 수 있습니다.</p>
+  <h3>따라 하기</h3><ol class="steps"><li><code>/context</code>로 크기와 큰 항목을 확인합니다.</li><li>같은 기능 작업은 <code>/compact</code>로 요약합니다.</li><li>새 기능은 <code>/clear</code>로 비우고 시작합니다.</li><li>다음에도 필요한 내용은 <code>CLAUDE.md</code>에 적습니다.</li><li>안 쓰는 MCP 서버는 꺼 둡니다.</li></ol>
+  <div class="example"><div class="muted small">예시 프롬프트</div><pre>/context</pre><button class="copy" type="button">복사</button></div>
+  <ul class="tips"><li>압축하면 이전 대화의 세부가 사라질 수 있습니다.</li></ul>
+  <h3>자세한 기능 가이드</h3><div class="refs"><a class="refl" href="../guide/code-basics.html#g7">Claude Code 기본 › 컨텍스트 확인하고 정리하기</a></div>
+  <h3>참고 영상</h3><div class="vchips one"><a class="vchip" href="https://www.youtube.com/watch?v=eW3oTyfeWZ0" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/eW3oTyfeWZ0/mqdefault.jpg" alt="" loading="lazy"><span><b>Claude Code 컨텍스트 관리 요령</b><span class="muted">Claude (공식) · 2026-05-18</span></span></a><a class="vchip" href="https://www.youtube.com/watch?v=Kf5-HWJPTIE" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/Kf5-HWJPTIE/mqdefault.jpg" alt="" loading="lazy"><span><b>Claude Code 컨텍스트 엔지니어링 핵심 기법</b><span class="muted">IndyDevDan · 2025-09-08</span></span></a></div>
+  <label class="donel"><input type="checkbox" class="donebox" data-id="s5"> 이 단계 완료</label>
+  <div class="dr-nav"><button type="button" class="nav-b" data-go="s4">← 계획 세우고 구현하기</button><button type="button" class="nav-b next" data-go="s6">반복 작업을 스킬로 저장 →</button></div>
+</dialog><dialog class="drawer" id="d-s6" aria-labelledby="t-s6">
+  <div class="dr-head"><span class="muted small">6 / 7 · 키우기</span>
+    <button type="button" class="x" data-close aria-label="닫기">✕</button></div>
+  <h2 id="t-s6">반복 작업을 스킬로 저장</h2>
+  <div class="cos"><span class="co strong">Claude Code</span></div>
+  <p>스킬은 작업 방법을 마크다운 파일로 적어 두면 관련 요청에서 자동으로 불러 쓰는 기능입니다. 같은 일을 세 번 하게 되면 만들어 둡니다.</p>
+  <h3>따라 하기</h3><ol class="steps"><li>잘 쓴 결과물 하나를 Claude에 올립니다.</li><li>이 양식으로 스킬을 만들어 달라고 요청합니다.</li><li>만들어진 <code>SKILL.md</code>를 읽고 빠진 규칙을 추가합니다.</li><li>Claude Code를 다시 실행하고 <code>/</code>로 스킬이 보이는지 확인합니다.</li><li>이번 주 자료만 넣어 결과를 받습니다.</li></ol>
+  <div class="example"><div class="muted small">예시 프롬프트</div><pre>잘 쓴 이 주간 보고서를 양식으로 삼아 &#x27;주간 보고서&#x27; 스킬을 만들어 줘. 이번 주 자료만 주면 같은 구성으로 초안을 쓰게 해 줘.</pre><button class="copy" type="button">복사</button></div>
+  <ul class="tips"><li><code>배포</code>처럼 위험한 작업은 자동 호출에 맡기지 말고 직접 부르세요.</li></ul>
+  <h3>자세한 기능 가이드</h3><div class="refs"><a class="refl" href="../guide/code-advanced.html#g1">Claude Code 고급 › 스킬 만들어 반복 작업 맡기기</a></div>
+  <h3>참고 영상</h3><div class="vchips one"><a class="vchip" href="https://www.youtube.com/watch?v=oQ8uAV0LrMs" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/oQ8uAV0LrMs/mqdefault.jpg" alt="" loading="lazy"><span><b>디자인 시스템과 스킬로 AI 티 안 나는 PPT 만들기</b><span class="muted">이동훈의 루트AI · 2026-05-27</span></span></a><a class="vchip" href="https://www.youtube.com/watch?v=NXpLy2b88Cg" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/NXpLy2b88Cg/mqdefault.jpg" alt="" loading="lazy"><span><b>직장인이 알아야 할 클로드 핵심 기능 16가지</b><span class="muted">이동훈의 루트AI · 2026-11-15</span></span></a><a class="vchip" href="https://www.youtube.com/watch?v=SYKUWLSrKWA" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/SYKUWLSrKWA/mqdefault.jpg" alt="" loading="lazy"><span><b>클로드 코드 + n8n MCP를 Skills로 바꿔 자동화하기</b><span class="muted">이동훈의 루트AI · 2026-03-05</span></span></a><a class="vchip" href="https://www.youtube.com/watch?v=bjdBVZa66oU" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/bjdBVZa66oU/mqdefault.jpg" alt="" loading="lazy"><span><b>스킬(Skills)이란 무엇인가</b><span class="muted">Claude (공식) · 2026-02-27</span></span></a></div>
+  <label class="donel"><input type="checkbox" class="donebox" data-id="s6"> 이 단계 완료</label>
+  <div class="dr-nav"><button type="button" class="nav-b" data-go="s5">← 컨텍스트 관리하기</button><button type="button" class="nav-b next" data-go="s7">휴대폰으로 세션 이어가기 →</button></div>
+</dialog><dialog class="drawer" id="d-s7" aria-labelledby="t-s7">
+  <div class="dr-head"><span class="muted small">7 / 7 · 키우기</span>
+    <button type="button" class="x" data-close aria-label="닫기">✕</button></div>
+  <h2 id="t-s7">휴대폰으로 세션 이어가기</h2>
+  <div class="cos"><span class="co strong">Claude Code</span></div>
+  <p>내 컴퓨터에서 도는 세션에 웹이나 모바일 앱으로 접속해 이어서 작업합니다. 작업은 내 컴퓨터에서 실행됩니다.</p>
+  <h3>따라 하기</h3><ol class="steps"><li>프로젝트 폴더에서 <code>claude remote-control</code>을 실행합니다.</li><li>표시된 URL을 열거나 스페이스바로 QR 코드를 스캔합니다.</li><li>휴대폰에서 진행 중인 세션을 확인하고 답합니다.</li><li>실행 중인 세션은 <code>/remote-control</code>로 넘깁니다.</li></ol>
+  <div class="example"><div class="muted small">예시 프롬프트</div><pre>claude remote-control</pre><button class="copy" type="button">복사</button></div>
+  <ul class="tips"><li>컴퓨터가 켜져 있어야 하며, 꺼져도 되려면 클라우드 세션을 쓰세요.</li><li>본인 요금제에서 제공되는지 확인하세요.</li></ul>
+  <h3>자세한 기능 가이드</h3><div class="refs"><a class="refl" href="../guide/code-basics.html#g10">Claude Code 기본 › 원격 제어로 휴대폰에서 세션 이어가기</a><a class="refl" href="../guide/code-basics.html#g11">Claude Code 기본 › 웹·클라우드에서 Claude Code 쓰기</a></div>
+  <h3>참고 영상</h3><div class="vchips one"><a class="vchip" href="https://www.youtube.com/watch?v=Ko7_tC1fMMM" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/Ko7_tC1fMMM/mqdefault.jpg" alt="" loading="lazy"><span><b>Claude Code 원격 제어로 어디서나 세션 이어가기</b><span class="muted">Claude (공식) · 2026-03-17</span></span></a><a class="vchip" href="https://www.youtube.com/watch?v=-OH1y7CjIew" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/-OH1y7CjIew/mqdefault.jpg" alt="" loading="lazy"><span><b>Claude Code 클라우드 세션으로 외출 중에도 코딩하기</b><span class="muted">Claude (공식) · 2026-10-13</span></span></a><a class="vchip" href="https://www.youtube.com/watch?v=NOe0m1TTA5w" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/NOe0m1TTA5w/mqdefault.jpg" alt="" loading="lazy"><span><b>클로드 코드로 영상 편집 자동화하기 (왕초보용)</b><span class="muted">신영선의 AI탐구 · 2026-11-21</span></span></a></div>
+  <label class="donel"><input type="checkbox" class="donebox" data-id="s7"> 이 단계 완료</label>
+  <div class="dr-nav"><button type="button" class="nav-b" data-go="s6">← 반복 작업을 스킬로 저장</button><span></span></div>
+</dialog>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p>각 유튜브 채널의 공개 영상과 자막을 AI(Claude)가 요약·정리했습니다. 자세한 내용과 최신 화면은 원본 영상을 확인하세요. 영상의 저작권은 각 채널에 있습니다.</p>
+    <p class="muted">매일 밤 8시 업데이트 · 모니터링 채널 9곳</p>
+  </div>
+</footer>
+<script>
+(() => {
+  const key = 'flow-done:' + location.pathname;
+  let done = new Set();
+  try { done = new Set(JSON.parse(localStorage.getItem(key) || '[]')); } catch (e) {}
+  const nodes = [...document.querySelectorAll('.node')];
+  const bar = document.getElementById('prog-bar'), txt = document.getElementById('prog-txt');
+  function paint() {
+    nodes.forEach(n => n.classList.toggle('done', done.has(n.dataset.id)));
+    document.querySelectorAll('.donebox').forEach(c => c.checked = done.has(c.dataset.id));
+    const k = nodes.filter(n => done.has(n.dataset.id)).length;
+    bar.style.width = (100 * k / nodes.length) + '%';
+    txt.textContent = k + ' / ' + nodes.length + ' 단계 완료';
+  }
+  function save() { try { localStorage.setItem(key, JSON.stringify([...done])); } catch (e) {} paint(); }
+  function open(id) {
+    document.querySelectorAll('dialog[open]').forEach(d => d.close());
+    const d = document.getElementById('d-' + id);
+    if (d) { d.showModal(); d.scrollTop = 0; history.replaceState(null, '', '#' + id); }
+  }
+  nodes.forEach(n => n.addEventListener('click', () => open(n.dataset.id)));
+  document.querySelectorAll('[data-go]').forEach(b => b.addEventListener('click', () => open(b.dataset.go)));
+  document.querySelectorAll('dialog').forEach(d => {
+    d.addEventListener('click', ev => { if (ev.target === d) d.close(); });   // backdrop click
+    d.addEventListener('close', () => history.replaceState(null, '', location.pathname));
+  });
+  document.querySelectorAll('[data-close]').forEach(b => b.addEventListener('click', () => b.closest('dialog').close()));
+  document.querySelectorAll('.donebox').forEach(c => c.addEventListener('change', () => {
+    c.checked ? done.add(c.dataset.id) : done.delete(c.dataset.id); save(); }));
+  document.getElementById('reset').addEventListener('click', () => { done.clear(); save(); });
+  document.querySelectorAll('.copy').forEach(b => b.addEventListener('click', () => {
+    navigator.clipboard.writeText(b.previousElementSibling.innerText).then(() => {
+      b.textContent = '복사됨'; setTimeout(() => b.textContent = '복사', 1500); }); }));
+  paint();
+  if (location.hash.length > 1) open(location.hash.slice(1));
+})();
+</script>
+</body>
+</html>
